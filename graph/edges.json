@@ -1,0 +1,27 @@
+[
+  {
+    "source": "pattern",
+    "target": "confirmation",
+    "relation": "requires_confirmation"
+  },
+  {
+    "source": "setup",
+    "target": "invalidation_condition",
+    "relation": "invalidated_by"
+  },
+  {
+    "source": "trade_setup",
+    "target": "macro_context",
+    "relation": "filtered_by_macro"
+  },
+  {
+    "source": "trade",
+    "target": "risk_rule",
+    "relation": "managed_by_risk"
+  },
+  {
+    "source": "signal",
+    "target": "multi_factor_score",
+    "relation": "scored_by"
+  }
+]

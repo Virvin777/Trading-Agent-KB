@@ -1,1 +1,5 @@
-rules: []
+rules:
+  - id: minimum_rr
+    type: risk
+    if: risk_reward_below_threshold
+    then: do_not_trade

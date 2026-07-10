@@ -1,1 +1,21 @@
-relations: []
+relations:
+  - id: requires_confirmation
+    from: pattern
+    to: confirmation
+    description: A setup/pattern requires confirmation before execution.
+  - id: invalidated_by
+    from: setup
+    to: invalidation_condition
+    description: A setup is cancelled when invalidation appears.
+  - id: filtered_by_macro
+    from: trade_setup
+    to: macro_context
+    description: "Macro regime can allow, reduce, or block trade direction."
+  - id: managed_by_risk
+    from: trade
+    to: risk_rule
+    description: Every trade must pass risk and position sizing rules.
+  - id: scored_by
+    from: signal
+    to: multi_factor_score
+    description: Signals are ranked by weighted trend/location/confirmation/volume/volatility/RR score.

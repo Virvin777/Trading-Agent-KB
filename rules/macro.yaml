@@ -1,1 +1,5 @@
-rules: []
+rules:
+  - id: macro_filter
+    type: macro
+    if: macro_bias_conflicts_with_trade_direction
+    then: skip_or_reduce_size

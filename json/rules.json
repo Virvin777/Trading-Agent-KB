@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "evaluation_order": [
+    "safety",
+    "macro",
+    "trend",
+    "market_structure",
+    "pattern",
+    "confirmation",
+    "risk",
+    "execution"
+  ],
+  "rules": [
+    {
+      "id": "capital_protection_first",
+      "type": "safety",
+      "if": [
+        "risk_limit_exceeded",
+        "unclear_context"
+      ],
+      "then": [
+        "do_not_trade"
+      ]
+    },
+    {
+      "id": "higher_timeframe_dominates",
+      "type": "trend",
+      "if": [
+        "lower_timeframe_signal_conflicts_with_higher_timeframe"
+      ],
+      "then": [
+        "reduce_confidence_or_skip"
+      ]
+    },
+    {
+      "id": "confirmation_required",
+      "type": "pattern",
+      "if": [
+        "pattern_detected",
+        "no_confirmation"
+      ],
+      "then": [
+        "wait"
+      ]
+    },
+    {
+      "id": "macro_filter",
+      "type": "macro",
+      "if": [
+        "macro_bias_conflicts_with_trade_direction"
+      ],
+      "then": [
+        "skip_or_reduce_size"
+      ]
+    },
+    {
+      "id": "minimum_rr",
+      "type": "risk",
+      "if": [
+        "risk_reward_below_threshold"
+      ],
+      "then": [
+        "do_not_trade"
+      ]
+    }
+  ]
+}

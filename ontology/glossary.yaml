@@ -1,1 +1,321 @@
-glossary: []
+glossary:
+  - id: trading_agent_core_foundations
+    name: Trading Agent Core Foundations
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: core_principles
+    name: Core principles
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: market_regimes
+    name: Market regimes
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: trend
+    name: Trend
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: range
+    name: Range
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: expansion
+    name: Expansion
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: compression
+    name: Compression
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: pattern_scoring
+    name: Pattern scoring
+    type: pattern
+    source: Knowledge_Base_Part_01.md
+  - id: hammer
+    name: Hammer
+    type: pattern
+    source: Knowledge_Base_Part_01.md
+  - id: bullish_engulfing
+    name: Bullish Engulfing
+    type: pattern
+    source: Knowledge_Base_Part_01.md
+  - id: news_filter
+    name: News filter
+    type: indicator
+    source: Knowledge_Base_Part_01.md
+  - id: risk
+    name: Risk
+    type: risk
+    source: Knowledge_Base_Part_01.md
+  - id: agent_rule
+    name: Agent rule
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: roadmap
+    name: Roadmap
+    type: general
+    source: Knowledge_Base_Part_01.md
+  - id: candlestick_encyclopedia_agent_edition
+    name: "Candlestick Encyclopedia (Agent Edition)"
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: standard_schema
+    name: Standard Schema
+    type: indicator
+    source: Knowledge_Base_Part_02.md
+  - id: inverted_hammer
+    name: Inverted Hammer
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: hanging_man
+    name: Hanging Man
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: shooting_star
+    name: Shooting Star
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: bearish_engulfing
+    name: Bearish Engulfing
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: harami
+    name: Harami
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: piercing_line
+    name: Piercing Line
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: dark_cloud_cover
+    name: Dark Cloud Cover
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: morning_star
+    name: Morning Star
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: evening_star
+    name: Evening Star
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: doji
+    name: Doji
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: dragonfly_doji
+    name: Dragonfly Doji
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: gravestone_doji
+    name: Gravestone Doji
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: three_white_soldiers
+    name: Three White Soldiers
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: three_black_crows
+    name: Three Black Crows
+    type: general
+    source: Knowledge_Base_Part_02.md
+  - id: universal_confirmation_matrix
+    name: Universal Confirmation Matrix
+    type: indicator
+    source: Knowledge_Base_Part_02.md
+  - id: pattern_priority
+    name: Pattern Priority
+    type: pattern
+    source: Knowledge_Base_Part_02.md
+  - id: forex_macro_knowledge_agent_edition
+    name: "Forex Macro Knowledge (Agent Edition)"
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: objective
+    name: Objective
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: 1_macro_priority
+    name: 1. Macro Priority
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: 2_central_banks
+    name: 2. Central Banks
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: federal_reserve_usd
+    name: "Federal Reserve (USD)"
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: ecb_eur
+    name: "ECB (EUR)"
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: bank_of_england
+    name: Bank of England
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: bank_of_japan
+    name: Bank of Japan
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: snb
+    name: SNB
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: rba
+    name: RBA
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: rbnz
+    name: RBNZ
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: bank_of_canada
+    name: Bank of Canada
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: 3_trading_sessions
+    name: 3. Trading Sessions
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: 4_currency_characteristics
+    name: 4. Currency Characteristics
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: 5_correlations
+    name: 5. Correlations
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: 6_news_engine
+    name: 6. News Engine
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: 7_volatility_regimes
+    name: 7. Volatility Regimes
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: 8_macro_score
+    name: 8. Macro Score
+    type: macro
+    source: Knowledge_Base_Part_03.md
+  - id: 9_agent_rules
+    name: 9. Agent Rules
+    type: general
+    source: Knowledge_Base_Part_03.md
+  - id: trade_execution_risk_management_agent_edition
+    name: "Trade Execution & Risk Management (Agent Edition)"
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 1_execution_pipeline
+    name: 1. Execution Pipeline
+    type: execution
+    source: Knowledge_Base_Part_04.md
+  - id: 2_position_sizing
+    name: 2. Position Sizing
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 3_stop_loss
+    name: 3. Stop Loss
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 4_take_profit
+    name: 4. Take Profit
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 5_trade_management
+    name: 5. Trade Management
+    type: execution
+    source: Knowledge_Base_Part_04.md
+  - id: 6_trailing_stop
+    name: 6. Trailing Stop
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 7_daily_risk_limits
+    name: 7. Daily Risk Limits
+    type: risk
+    source: Knowledge_Base_Part_04.md
+  - id: 8_trading_journal
+    name: 8. Trading Journal
+    type: general
+    source: Knowledge_Base_Part_04.md
+  - id: 9_quality_score
+    name: 9. Quality Score
+    type: general
+    source: Knowledge_Base_Part_04.md
+  - id: 10_agent_safety_rules
+    name: 10. Agent Safety Rules
+    type: general
+    source: Knowledge_Base_Part_04.md
+  - id: 11_post_trade_review
+    name: 11. Post-Trade Review
+    type: execution
+    source: Knowledge_Base_Part_04.md
+  - id: 12_output_schema
+    name: 12. Output Schema
+    type: indicator
+    source: Knowledge_Base_Part_04.md
+  - id: quantitative_filters_multi_factor_signal_model_agent_edition
+    name: "Quantitative Filters & Multi-Factor Signal Model (Agent Edition)"
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: purpose
+    name: Purpose
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 1_indicator_hierarchy
+    name: 1. Indicator Hierarchy
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 2_ema_filter
+    name: 2. EMA Filter
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 3_atr_filter
+    name: 3. ATR Filter
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 4_adx_filter
+    name: 4. ADX Filter
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 5_rsi
+    name: 5. RSI
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 6_macd
+    name: 6. MACD
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 7_vwap
+    name: 7. VWAP
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 8_volume_analysis
+    name: 8. Volume Analysis
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 9_volume_profile
+    name: 9. Volume Profile
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 10_cumulative_volume_delta_cvd
+    name: "10. Cumulative Volume Delta (CVD)"
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 11_multi_timeframe_matrix
+    name: 11. Multi-Timeframe Matrix
+    type: indicator
+    source: Knowledge_Base_Part_05.md
+  - id: 12_composite_confidence_score
+    name: 12. Composite Confidence Score
+    type: general
+    source: Knowledge_Base_Part_05.md
+  - id: 13_dynamic_position_sizing
+    name: 13. Dynamic Position Sizing
+    type: risk
+    source: Knowledge_Base_Part_05.md
+  - id: 14_ai_decision_output
+    name: 14. AI Decision Output
+    type: general
+    source: Knowledge_Base_Part_05.md

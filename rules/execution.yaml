@@ -1,1 +1,5 @@
-rules: []
+rules:
+  - id: confirmation_required
+    type: pattern
+    if: "pattern_detected, no_confirmation"
+    then: wait
