@@ -1,232 +1,261 @@
-# Knowledge_Base_Part_08
-# Trading Knowledge Graph (Agent Edition)
+# Trading-Agent-KB v2 knowledge graph
 
-## Purpose
+Generated from curated headings and unambiguous wikilinks.
 
-Represent trading concepts as a graph instead of isolated rules.
-Each node contains attributes and weighted relationships.
+## Nodes
 
----
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` — Data Contract and Point-in-Time Causality (v2) (`knowledge/core/data_contract_and_causality.md:1`)
+- `section:knowledge-core-data_contract_and_causality--l17--f37701f0764c` — As-of and closed-bar rule (`knowledge/core/data_contract_and_causality.md:17`)
+- `section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f` — Calendar lifecycle (`knowledge/core/data_contract_and_causality.md:23`)
+- `section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682` — Deterministic execution (`knowledge/core/data_contract_and_causality.md:35`)
+- `section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61` — Audit requirements (`knowledge/core/data_contract_and_causality.md:45`)
+- `section:knowledge-core-data_contract_and_causality--l49--210267bf9d64` — v1 migration (`knowledge/core/data_contract_and_causality.md:49`)
+- `section:knowledge-core-data_contract_and_causality--l5--44794cee3e79` — Canonical boundary (`knowledge/core/data_contract_and_causality.md:5`)
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` — Knowledge_Base_Part_01 (`knowledge/core/trading_agent_core_foundations.md:1`)
+- `section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c` — Roadmap (`knowledge/core/trading_agent_core_foundations.md:103`)
+- `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00` — Market regimes (`knowledge/core/trading_agent_core_foundations.md:15`)
+- `section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e` — Trend (`knowledge/core/trading_agent_core_foundations.md:17`)
+- `section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020` — Range (`knowledge/core/trading_agent_core_foundations.md:22`)
+- `section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4` — Expansion (`knowledge/core/trading_agent_core_foundations.md:27`)
+- `section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a` — Trading Agent Core Foundations (`knowledge/core/trading_agent_core_foundations.md:3`)
+- `section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae` — Compression (`knowledge/core/trading_agent_core_foundations.md:32`)
+- `section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f` — Pattern scoring (`knowledge/core/trading_agent_core_foundations.md:36`)
+- `section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1` — Hammer (`knowledge/core/trading_agent_core_foundations.md:51`)
+- `section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4` — Core principles (`knowledge/core/trading_agent_core_foundations.md:7`)
+- `section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8` — Bullish Engulfing (`knowledge/core/trading_agent_core_foundations.md:72`)
+- `section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f` — News filter (`knowledge/core/trading_agent_core_foundations.md:78`)
+- `section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd` — Risk (`knowledge/core/trading_agent_core_foundations.md:86`)
+- `section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5` — Agent rule (`knowledge/core/trading_agent_core_foundations.md:92`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l1--aa1b3a67adce` — Knowledge_Base_Part_04 (`knowledge/execution/trade_execution_and_risk_management.md:1`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l110--40026fd020c5` — 8. Trading Journal (`knowledge/execution/trade_execution_and_risk_management.md:110`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l129--f327eaa675e9` — 9. Quality Score (`knowledge/execution/trade_execution_and_risk_management.md:129`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l143--f13ae3c774fc` — 10. Agent Safety Rules (`knowledge/execution/trade_execution_and_risk_management.md:143`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l156--016c0e5b7de8` — 11. Post-Trade Review (`knowledge/execution/trade_execution_and_risk_management.md:156`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l169--399676f86325` — 12. Output Schema (`knowledge/execution/trade_execution_and_risk_management.md:169`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l19--62f9c8cd24d2` — 2. Position Sizing (`knowledge/execution/trade_execution_and_risk_management.md:19`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20` — Trade Execution & Risk Management (Agent Edition) (`knowledge/execution/trade_execution_and_risk_management.md:2`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l36--0163801267cd` — 3. Stop Loss (`knowledge/execution/trade_execution_and_risk_management.md:36`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63` — 1. Execution Pipeline (`knowledge/execution/trade_execution_and_risk_management.md:4`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l50--c91feb449917` — 4. Take Profit (`knowledge/execution/trade_execution_and_risk_management.md:50`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l66--5859fa404189` — 5. Trade Management (`knowledge/execution/trade_execution_and_risk_management.md:66`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l80--b595d7bb146e` — 6. Trailing Stop (`knowledge/execution/trade_execution_and_risk_management.md:80`)
+- `section:knowledge-execution-trade_execution_and_risk_management--l94--59b462d74437` — 7. Daily Risk Limits (`knowledge/execution/trade_execution_and_risk_management.md:94`)
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` — Indicator Specification (v2) (`knowledge/indicators/indicator_specification.md:1`)
+- `section:knowledge-indicators-indicator_specification--l13--47a678fd67bf` — 2. Default parameter registry (`knowledge/indicators/indicator_specification.md:13`)
+- `section:knowledge-indicators-indicator_specification--l27--da4e78dfa403` — 3. EMA, volatility, trend, and momentum semantics (`knowledge/indicators/indicator_specification.md:27`)
+- `section:knowledge-indicators-indicator_specification--l33--add9383cbcb9` — 4. VWAP and volume family (`knowledge/indicators/indicator_specification.md:33`)
+- `section:knowledge-indicators-indicator_specification--l41--25da194e7fe0` — 5. Provenance and availability (`knowledge/indicators/indicator_specification.md:41`)
+- `section:knowledge-indicators-indicator_specification--l5--80786dfe26a5` — 1. Universal calculation contract (`knowledge/indicators/indicator_specification.md:5`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l1--03277a56b56d` — Knowledge_Base_Part_05 (`knowledge/indicators/quantitative_filters_multi_factor_model.md:1`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l107--9dbe78a39e62` — 6. MACD (`knowledge/indicators/quantitative_filters_multi_factor_model.md:107`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l119--acbfbde2083a` — 7. VWAP (`knowledge/indicators/quantitative_filters_multi_factor_model.md:119`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l132--96c6d2c98d57` — 8. Volume Analysis (`knowledge/indicators/quantitative_filters_multi_factor_model.md:132`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l14--ed6ed89c8d5b` — 1. Indicator Hierarchy (`knowledge/indicators/quantitative_filters_multi_factor_model.md:14`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l145--c0231a374da7` — 9. Volume Profile (`knowledge/indicators/quantitative_filters_multi_factor_model.md:145`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l158--54993e2dda51` — 10. Cumulative Volume Delta (CVD) (`knowledge/indicators/quantitative_filters_multi_factor_model.md:158`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l170--d8785c522c65` — 11. Multi-Timeframe Matrix (`knowledge/indicators/quantitative_filters_multi_factor_model.md:170`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l194--20539a806416` — 12. Composite Confidence Score (`knowledge/indicators/quantitative_filters_multi_factor_model.md:194`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784` — Quantitative Filters & Multi-Factor Signal Model (Agent Edition) (`knowledge/indicators/quantitative_filters_multi_factor_model.md:2`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l221--971f7d229705` — 13. Dynamic Position Sizing (`knowledge/indicators/quantitative_filters_multi_factor_model.md:221`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l237--118549c4f524` — 14. AI Decision Output (`knowledge/indicators/quantitative_filters_multi_factor_model.md:237`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l42--6cc8eaf5c39e` — 2. EMA Filter (`knowledge/indicators/quantitative_filters_multi_factor_model.md:42`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df` — Purpose (`knowledge/indicators/quantitative_filters_multi_factor_model.md:6`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l63--d147dee9e65a` — 3. ATR Filter (`knowledge/indicators/quantitative_filters_multi_factor_model.md:63`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l78--11052a0eae7a` — 4. ADX Filter (`knowledge/indicators/quantitative_filters_multi_factor_model.md:78`)
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l94--56bf41c840e7` — 5. RSI (`knowledge/indicators/quantitative_filters_multi_factor_model.md:94`)
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` — Brent Operational Playbook (v2) (`knowledge/instruments/brent_playbook.md:1`)
+- `section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e` — 2. Sessions, rollover, DST, holidays, and spreads (`knowledge/instruments/brent_playbook.md:11`)
+- `section:knowledge-instruments-brent_playbook--l17--afb678693dd5` — 3. Specific drivers and event handling (`knowledge/instruments/brent_playbook.md:17`)
+- `section:knowledge-instruments-brent_playbook--l23--f0b5d549af37` — 4. Setup and risk adjustments (`knowledge/instruments/brent_playbook.md:23`)
+- `section:knowledge-instruments-brent_playbook--l27--211a4828c307` — 5. Portfolio correlation cluster (`knowledge/instruments/brent_playbook.md:27`)
+- `section:knowledge-instruments-brent_playbook--l5--facaabd69c71` — 1. Instrument and contract identity (`knowledge/instruments/brent_playbook.md:5`)
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` — Forex Pair Operational Playbook (v2) (`knowledge/instruments/forex_pair_playbook.md:1`)
+- `section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c` — 2. Sessions, rollover, DST, holidays, and costs (`knowledge/instruments/forex_pair_playbook.md:11`)
+- `section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6` — 3. Pair macro and specific drivers (`knowledge/instruments/forex_pair_playbook.md:19`)
+- `section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0` — 4. Setup and risk adjustment (`knowledge/instruments/forex_pair_playbook.md:25`)
+- `section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe` — 5. Portfolio correlation cluster (`knowledge/instruments/forex_pair_playbook.md:29`)
+- `section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4` — 1. Pair identity and mandatory data (`knowledge/instruments/forex_pair_playbook.md:5`)
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` — XAGUSD Operational Playbook (v2) (`knowledge/instruments/xagusd_playbook.md:1`)
+- `section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86` — 3. Specific drivers (`knowledge/instruments/xagusd_playbook.md:15`)
+- `section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7` — 4. Setup and risk adjustments (`knowledge/instruments/xagusd_playbook.md:21`)
+- `section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e` — 5. Portfolio correlation cluster (`knowledge/instruments/xagusd_playbook.md:25`)
+- `section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3` — 1. Instrument and mandatory inputs (`knowledge/instruments/xagusd_playbook.md:5`)
+- `section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1` — 2. Sessions, rollover, DST, holidays, and spread (`knowledge/instruments/xagusd_playbook.md:9`)
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` — XAUUSD Operational Playbook (v2) (`knowledge/instruments/xauusd_playbook.md:1`)
+- `section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07` — 3. Specific drivers and directional interpretation (`knowledge/instruments/xauusd_playbook.md:17`)
+- `section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f` — 4. Setup and risk adjustments (`knowledge/instruments/xauusd_playbook.md:23`)
+- `section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9` — 5. Portfolio correlation cluster (`knowledge/instruments/xauusd_playbook.md:27`)
+- `section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6` — 1. Instrument and mandatory inputs (`knowledge/instruments/xauusd_playbook.md:5`)
+- `section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d` — 2. Sessions, rollover, DST, and holidays (`knowledge/instruments/xauusd_playbook.md:9`)
+- `section:knowledge-macro-forex_macro_knowledge--l1--9e5abd677da2` — Knowledge_Base_Part_03 (`knowledge/macro/forex_macro_knowledge.md:1`)
+- `section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94` — RBNZ (`knowledge/macro/forex_macro_knowledge.md:104`)
+- `section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe` — Bank of Canada (`knowledge/macro/forex_macro_knowledge.md:113`)
+- `section:knowledge-macro-forex_macro_knowledge--l122--e204b2d01c31` — 3. Trading Sessions (`knowledge/macro/forex_macro_knowledge.md:122`)
+- `section:knowledge-macro-forex_macro_knowledge--l141--3dc66d1c670e` — 4. Currency Characteristics (`knowledge/macro/forex_macro_knowledge.md:141`)
+- `section:knowledge-macro-forex_macro_knowledge--l168--f66f572244bd` — 5. Correlations (`knowledge/macro/forex_macro_knowledge.md:168`)
+- `section:knowledge-macro-forex_macro_knowledge--l184--96d5a744b37d` — 6. News Engine (`knowledge/macro/forex_macro_knowledge.md:184`)
+- `section:knowledge-macro-forex_macro_knowledge--l198--2639fc341926` — 7. Volatility Regimes (`knowledge/macro/forex_macro_knowledge.md:198`)
+- `section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d` — Forex Macro Knowledge (Agent Edition) (`knowledge/macro/forex_macro_knowledge.md:2`)
+- `section:knowledge-macro-forex_macro_knowledge--l211--b575b9d5e3da` — 8. Macro Score (`knowledge/macro/forex_macro_knowledge.md:211`)
+- `section:knowledge-macro-forex_macro_knowledge--l225--664ea42c034f` — 9. Agent Rules (`knowledge/macro/forex_macro_knowledge.md:225`)
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` — 2. Central Banks (`knowledge/macro/forex_macro_knowledge.md:35`)
+- `section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1` — Federal Reserve (USD) (`knowledge/macro/forex_macro_knowledge.md:37`)
+- `section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e` — ECB (EUR) (`knowledge/macro/forex_macro_knowledge.md:55`)
+- `section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3` — Objective (`knowledge/macro/forex_macro_knowledge.md:6`)
+- `section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2` — Bank of England (`knowledge/macro/forex_macro_knowledge.md:65`)
+- `section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8` — Bank of Japan (`knowledge/macro/forex_macro_knowledge.md:77`)
+- `section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973` — SNB (`knowledge/macro/forex_macro_knowledge.md:88`)
+- `section:knowledge-macro-forex_macro_knowledge--l9--523b19a52151` — 1. Macro Priority (`knowledge/macro/forex_macro_knowledge.md:9`)
+- `section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077` — RBA (`knowledge/macro/forex_macro_knowledge.md:94`)
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` — Live Macro Model (v2) (`knowledge/macro/live_macro_model.md:1`)
+- `section:knowledge-macro-live_macro_model--l11--0111641f2bd1` — 2. Event lifecycle, surprise, and revisions (`knowledge/macro/live_macro_model.md:11`)
+- `section:knowledge-macro-live_macro_model--l19--3ee57eff9e67` — 3. Rates, yields, DXY, and transformations (`knowledge/macro/live_macro_model.md:19`)
+- `section:knowledge-macro-live_macro_model--l30--64485936324e` — 4. Decay, component normalization, and currency scores (`knowledge/macro/live_macro_model.md:30`)
+- `section:knowledge-macro-live_macro_model--l42--1df1ae77169f` — 5. Dynamic correlations and significance (`knowledge/macro/live_macro_model.md:42`)
+- `section:knowledge-macro-live_macro_model--l48--5c7279a965c5` — 6. Regime state, hysteresis, and state changes (`knowledge/macro/live_macro_model.md:48`)
+- `section:knowledge-macro-live_macro_model--l5--06a44d6abcdc` — 1. Macro provider registry contract (`knowledge/macro/live_macro_model.md:5`)
+- `section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe` — 7. Currency driver registry (`knowledge/macro/live_macro_model.md:54`)
+- `section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6` — 8. Decision and audit policy (`knowledge/macro/live_macro_model.md:58`)
+- `section:knowledge-market_structure-institutional_market_concepts--l1--23d3981c8f51` — Knowledge_Base_Part_06 (`knowledge/market_structure/institutional_market_concepts.md:1`)
+- `section:knowledge-market_structure-institutional_market_concepts--l102--c4a1c293d568` — 8. Order Blocks (`knowledge/market_structure/institutional_market_concepts.md:102`)
+- `section:knowledge-market_structure-institutional_market_concepts--l116--bb43fc89073e` — 9. Breaker Blocks (`knowledge/market_structure/institutional_market_concepts.md:116`)
+- `section:knowledge-market_structure-institutional_market_concepts--l124--124222a96d14` — 10. Mitigation Blocks (`knowledge/market_structure/institutional_market_concepts.md:124`)
+- `section:knowledge-market_structure-institutional_market_concepts--l13--afcba2307549` — 1. Market Structure (`knowledge/market_structure/institutional_market_concepts.md:13`)
+- `section:knowledge-market_structure-institutional_market_concepts--l134--bbee2d94475b` — 11. Fair Value Gap (FVG) (`knowledge/market_structure/institutional_market_concepts.md:134`)
+- `section:knowledge-market_structure-institutional_market_concepts--l147--46f2f2ed9048` — 12. Premium / Discount (`knowledge/market_structure/institutional_market_concepts.md:147`)
+- `section:knowledge-market_structure-institutional_market_concepts--l161--e226b1e6184e` — 13. Kill Zones (`knowledge/market_structure/institutional_market_concepts.md:161`)
+- `section:knowledge-market_structure-institutional_market_concepts--l173--c8600b25fe0c` — 14. Auction Market Theory (`knowledge/market_structure/institutional_market_concepts.md:173`)
+- `section:knowledge-market_structure-institutional_market_concepts--l185--96363e8d83e2` — 15. Order Flow Concepts (`knowledge/market_structure/institutional_market_concepts.md:185`)
+- `section:knowledge-market_structure-institutional_market_concepts--l197--12fdf7e4ba4d` — 16. Institutional Confidence Model (`knowledge/market_structure/institutional_market_concepts.md:197`)
+- `section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69` — Institutional Market Concepts (Agent Edition) (`knowledge/market_structure/institutional_market_concepts.md:2`)
+- `section:knowledge-market_structure-institutional_market_concepts--l215--993a91972264` — 17. Agent Output (`knowledge/market_structure/institutional_market_concepts.md:215`)
+- `section:knowledge-market_structure-institutional_market_concepts--l30--c805ca01b215` — 2. Break of Structure (BOS) (`knowledge/market_structure/institutional_market_concepts.md:30`)
+- `section:knowledge-market_structure-institutional_market_concepts--l48--24691138c9bd` — 3. Change of Character (CHoCH) (`knowledge/market_structure/institutional_market_concepts.md:48`)
+- `section:knowledge-market_structure-institutional_market_concepts--l58--23631caa56a1` — 4. Market Structure Shift (MSS) (`knowledge/market_structure/institutional_market_concepts.md:58`)
+- `section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66` — Scope (`knowledge/market_structure/institutional_market_concepts.md:6`)
+- `section:knowledge-market_structure-institutional_market_concepts--l69--c07e1a130d2f` — 5. Liquidity (`knowledge/market_structure/institutional_market_concepts.md:69`)
+- `section:knowledge-market_structure-institutional_market_concepts--l82--0ca4ff6aefc2` — 6. Liquidity Sweep (`knowledge/market_structure/institutional_market_concepts.md:82`)
+- `section:knowledge-market_structure-institutional_market_concepts--l93--cc019a83d12f` — 7. Equal Highs / Equal Lows (`knowledge/market_structure/institutional_market_concepts.md:93`)
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` — Operational Market-Structure Definitions (v2) (`knowledge/market_structure/operational_definitions.md:1`)
+- `section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd` — 2. Causal pivot algorithm (`knowledge/market_structure/operational_definitions.md:18`)
+- `section:knowledge-market_structure-operational_definitions--l24--901762633ba2` — 3. BOS, CHoCH, and MSS (`knowledge/market_structure/operational_definitions.md:24`)
+- `section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3` — 4. Liquidity sweep and equal levels (`knowledge/market_structure/operational_definitions.md:34`)
+- `section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53` — 5. Order blocks (`knowledge/market_structure/operational_definitions.md:40`)
+- `section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3` — 6. Fair value gap (FVG) (`knowledge/market_structure/operational_definitions.md:46`)
+- `section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f` — 1. Common data and closed-bar-only contract (`knowledge/market_structure/operational_definitions.md:5`)
+- `section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82` — 7. Dealing range, premium, and discount (`knowledge/market_structure/operational_definitions.md:52`)
+- `section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857` — 8. Multi-timeframe and audit precedence (`knowledge/market_structure/operational_definitions.md:58`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l1--f30597c5c593` — Knowledge_Base_Part_02 (`knowledge/patterns/candlestick_encyclopedia.md:1`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f` — Evening Star (`knowledge/patterns/candlestick_encyclopedia.md:103`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d` — Doji (`knowledge/patterns/candlestick_encyclopedia.md:108`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f` — Dragonfly Doji (`knowledge/patterns/candlestick_encyclopedia.md:122`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460` — Gravestone Doji (`knowledge/patterns/candlestick_encyclopedia.md:128`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104` — Three White Soldiers (`knowledge/patterns/candlestick_encyclopedia.md:134`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087` — Three Black Crows (`knowledge/patterns/candlestick_encyclopedia.md:140`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l145--0687c10f5ef3` — Universal Confirmation Matrix (`knowledge/patterns/candlestick_encyclopedia.md:145`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l163--0a9e55ffc956` — Pattern Priority (`knowledge/patterns/candlestick_encyclopedia.md:163`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7` — Hammer (`knowledge/patterns/candlestick_encyclopedia.md:19`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` — Candlestick Encyclopedia (Agent Edition) (`knowledge/patterns/candlestick_encyclopedia.md:2`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48` — Standard Schema (`knowledge/patterns/candlestick_encyclopedia.md:4`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000` — Inverted Hammer (`knowledge/patterns/candlestick_encyclopedia.md:40`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6` — Hanging Man (`knowledge/patterns/candlestick_encyclopedia.md:47`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b` — Shooting Star (`knowledge/patterns/candlestick_encyclopedia.md:53`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98` — Bullish Engulfing (`knowledge/patterns/candlestick_encyclopedia.md:64`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac` — Bearish Engulfing (`knowledge/patterns/candlestick_encyclopedia.md:75`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345` — Harami (`knowledge/patterns/candlestick_encyclopedia.md:80`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834` — Piercing Line (`knowledge/patterns/candlestick_encyclopedia.md:86`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483` — Dark Cloud Cover (`knowledge/patterns/candlestick_encyclopedia.md:92`)
+- `section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414` — Morning Star (`knowledge/patterns/candlestick_encyclopedia.md:97`)
 
-# Node Types
+## Edges
 
-Market
-Trend
-Structure
-Liquidity
-Pattern
-Indicator
-Macro
-Risk
-Execution
-Position
-Outcome
-
----
-
-# Core Graph
-
-Market
- ├── Trend
- │    ├── Bullish
- │    ├── Bearish
- │    └── Range
- │
- ├── Structure
- │    ├── HH
- │    ├── HL
- │    ├── LH
- │    ├── LL
- │    ├── BOS
- │    ├── CHoCH
- │    └── MSS
- │
- ├── Liquidity
- │    ├── Buy Side
- │    ├── Sell Side
- │    ├── Sweep
- │    ├── Equal High
- │    └── Equal Low
- │
- ├── Pattern
- │    ├── Hammer
- │    ├── Engulfing
- │    ├── Morning Star
- │    ├── Doji
- │    └── Shooting Star
- │
- ├── Quant
- │    ├── EMA
- │    ├── ATR
- │    ├── ADX
- │    ├── RSI
- │    ├── MACD
- │    ├── VWAP
- │    ├── Volume
- │    └── Volume Profile
- │
- └── Macro
-      ├── Rates
-      ├── CPI
-      ├── NFP
-      ├── GDP
-      └── Central Bank
-
----
-
-# Relationship Types
-
-CONFIRMS
-WEAKENS
-INVALIDATES
-REQUIRES
-PRECEDES
-FOLLOWS
-INCREASES_PROBABILITY
-DECREASES_PROBABILITY
-
----
-
-# Example Edges
-
-Hammer
-REQUIRES
-Downtrend
-
-Hammer
-CONFIRMS
-Bullish Reversal
-
-Hammer
-INCREASES_PROBABILITY
-Only if Support exists
-
-Doji
-REQUIRES
-Confirmation
-
-BOS
-FOLLOWS
-Trend
-
-CHoCH
-PRECEDES
-Possible reversal
-
-Liquidity Sweep
-PRECEDES
-Either continuation or reversal
-depending on confirmation
-
-EMA200
-CONFIRMS
-Institutional trend
-
-ATR Expansion
-CONFIRMS
-Breakout quality
-
-VWAP
-CONFIRMS
-Institutional participation
-
----
-
-# Confidence Propagation
-
-Primary Context
-Weight 1.00
-
-Trend
-0.90
-
-Structure
-0.85
-
-Liquidity
-0.80
-
-Macro
-0.75
-
-Volume
-0.70
-
-Pattern
-0.60
-
-Oscillators
-0.40
-
-Never allow a lower-weight node to override a higher-weight node.
-
----
-
-# Agent Traversal
-
-Input
- ↓
-Macro
- ↓
-Trend
- ↓
-Structure
- ↓
-Liquidity
- ↓
-Pattern
- ↓
-Confirmation
- ↓
-Risk
- ↓
-Decision
-
-Traversal stops immediately if any mandatory node returns INVALID.
-
----
-
-# Graph JSON Schema
-
-{
- "node":"",
- "type":"",
- "attributes":{},
- "edges":[
-   {
-    "target":"",
-    "relation":"",
-    "weight":0.0
-   }
- ]
-}
-
----
-
-# Explainability Graph
-
-Every decision stores:
-
-Root Cause
-Supporting Nodes
-Rejected Nodes
-Confidence Contribution
-Final Decision
-
-This enables deterministic reasoning and post-trade audit.
-
----
-
-# Future Expansion
-
-Additional node families:
-
-Options
-Futures
-Seasonality
-Cross-asset Correlations
-Sentiment
-Machine Learning Models
-Portfolio Risk
-Execution Algorithms
-Broker Constraints
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l17--f37701f0764c`
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f`
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682`
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61`
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l49--210267bf9d64`
+- `section:knowledge-core-data_contract_and_causality--l1--729ef679a35f` -[contains]-> `section:knowledge-core-data_contract_and_causality--l5--44794cee3e79`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd`
+- `section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5`
+- `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e`
+- `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020`
+- `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4`
+- `section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae`
+- `section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a` -[contains]-> `section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4`
+- `section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20` -[contains]-> `section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63`
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` -[contains]-> `section:knowledge-indicators-indicator_specification--l13--47a678fd67bf`
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` -[contains]-> `section:knowledge-indicators-indicator_specification--l27--da4e78dfa403`
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` -[contains]-> `section:knowledge-indicators-indicator_specification--l33--add9383cbcb9`
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` -[contains]-> `section:knowledge-indicators-indicator_specification--l41--25da194e7fe0`
+- `section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc` -[contains]-> `section:knowledge-indicators-indicator_specification--l5--80786dfe26a5`
+- `section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784` -[contains]-> `section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df`
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` -[contains]-> `section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e`
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` -[contains]-> `section:knowledge-instruments-brent_playbook--l17--afb678693dd5`
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` -[contains]-> `section:knowledge-instruments-brent_playbook--l23--f0b5d549af37`
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` -[contains]-> `section:knowledge-instruments-brent_playbook--l27--211a4828c307`
+- `section:knowledge-instruments-brent_playbook--l1--1523ad418e04` -[contains]-> `section:knowledge-instruments-brent_playbook--l5--facaabd69c71`
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` -[contains]-> `section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c`
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` -[contains]-> `section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6`
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` -[contains]-> `section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0`
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` -[contains]-> `section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe`
+- `section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da` -[contains]-> `section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4`
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` -[contains]-> `section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86`
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` -[contains]-> `section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7`
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` -[contains]-> `section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e`
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` -[contains]-> `section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3`
+- `section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683` -[contains]-> `section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1`
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` -[contains]-> `section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07`
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` -[contains]-> `section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f`
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` -[contains]-> `section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9`
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` -[contains]-> `section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6`
+- `section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a` -[contains]-> `section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d`
+- `section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973`
+- `section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456` -[contains]-> `section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l11--0111641f2bd1`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l19--3ee57eff9e67`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l30--64485936324e`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l42--1df1ae77169f`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l48--5c7279a965c5`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l5--06a44d6abcdc`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe`
+- `section:knowledge-macro-live_macro_model--l1--dcc03d4eae75` -[contains]-> `section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6`
+- `section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69` -[contains]-> `section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l24--901762633ba2`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82`
+- `section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84` -[contains]-> `section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483`
+- `section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46` -[contains]-> `section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414`

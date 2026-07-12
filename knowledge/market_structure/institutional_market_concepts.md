@@ -1,6 +1,8 @@
 # Knowledge_Base_Part_06
 # Institutional Market Concepts (Agent Edition)
 
+> **v2 precedence:** This note is retained as useful legacy context. For executable definitions, use [Operational Market-Structure Definitions v2](operational_definitions.md). The v2 normative specification takes precedence over every conflicting or ambiguous definition, score, threshold, and output below; `schemas/*.schema.json` and `rules/v2/*.yaml` remain the highest authority.
+
 ## Scope
 
 This module describes institutional-style concepts frequently used by discretionary

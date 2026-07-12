@@ -1,0 +1,168 @@
+{
+  "artifacts": {
+    "dist/graph.json": {
+      "bytes": 76036,
+      "sha256": "f08cbb73891909072f0e6717ef51af6e76333810df991c29faf9d4da7fb979ac"
+    },
+    "dist/knowledge_base.md": {
+      "bytes": 59203,
+      "sha256": "3d8ff9308f16e14360105ff0f9675ba821715d926faea85279c1c2c99e0d81e0"
+    },
+    "dist/patterns.json": {
+      "bytes": 2207,
+      "sha256": "3fb683085aea8fa59d048a40a3c9478ae025a9c4b9440bbee1ad0d86960effd9"
+    },
+    "dist/rag_chunks.md": {
+      "bytes": 84407,
+      "sha256": "9753765668748c41dd32e64ec32741fb29359c500363ce9f14f839a40d0d2fbf"
+    },
+    "dist/rules.yaml": {
+      "bytes": 12622,
+      "sha256": "58277f6b1a79f1446530e004553ff750e6654cd49573eb5f43c09de1430a5ad2"
+    },
+    "graph/edges.json": {
+      "bytes": 33920,
+      "sha256": "8d6c27259b5c3d5c5a68f3fb521736faa56ec2f93c483ab93ce9e89ce876aede"
+    },
+    "graph/graph.json": {
+      "bytes": 76036,
+      "sha256": "f08cbb73891909072f0e6717ef51af6e76333810df991c29faf9d4da7fb979ac"
+    },
+    "graph/nodes.json": {
+      "bytes": 42090,
+      "sha256": "6f4ae0e94aba6d7c616a406b63127fb0f43a78ccb3ee585ab352f3a33d034c26"
+    },
+    "graph/trading_knowledge_graph.md": {
+      "bytes": 40726,
+      "sha256": "b29591ba98b96bc0733f9dd139e9cf9e98c62295de48ae6ff026d9724d9ce043"
+    },
+    "json/ontology_entities.json": {
+      "bytes": 20036,
+      "sha256": "c39a8fbddc8e4dadc88e2eecb3bfebae839d76eacddcb1b577eecbec421d8c34"
+    },
+    "json/patterns.json": {
+      "bytes": 2207,
+      "sha256": "3fb683085aea8fa59d048a40a3c9478ae025a9c4b9440bbee1ad0d86960effd9"
+    },
+    "json/rules.json": {
+      "bytes": 17395,
+      "sha256": "cc462a8c0d43131c21f9571677b7795267f83cf41c55c4cfafd92f8e7599a35e"
+    },
+    "rag/chunks/chunks.md": {
+      "bytes": 84407,
+      "sha256": "9753765668748c41dd32e64ec32741fb29359c500363ce9f14f839a40d0d2fbf"
+    },
+    "rag/metadata/chunks.jsonl": {
+      "bytes": 54124,
+      "sha256": "f73402d52302768feb7b3ff776f55ea2d02a17b4815877b09c230e3f48fbe1a9"
+    }
+  },
+  "canonical_inputs": {
+    "knowledge/core/data_contract_and_causality.md": {
+      "bytes": 4653,
+      "sha256": "523255bb97060577d3f9dfe5328a68d99c914d63ba24ef49c0cafd8bf4c44034"
+    },
+    "knowledge/core/trading_agent_core_foundations.md": {
+      "bytes": 1589,
+      "sha256": "6633842d1ca91d73c1b9ebd636195eac572feffc797de7dbf8b42b277e295764"
+    },
+    "knowledge/execution/trade_execution_and_risk_management.md": {
+      "bytes": 2560,
+      "sha256": "27cc17629d28da1b3a4e9bbb1db1009c0863c2b78cccab8471eb240e62c304ce"
+    },
+    "knowledge/indicators/indicator_specification.md": {
+      "bytes": 6028,
+      "sha256": "496d9f565f8facb9284625040ef74acd889f284cf4c61cbc58f71b37c14fe7a7"
+    },
+    "knowledge/indicators/quantitative_filters_multi_factor_model.md": {
+      "bytes": 3548,
+      "sha256": "27ac6aa146a4f6bdfaade15994077fa07b00e0952e0f1b3bfdee82fa14ddd5a2"
+    },
+    "knowledge/instruments/brent_playbook.md": {
+      "bytes": 3775,
+      "sha256": "49185659c323dfad18b6d3f92ef64f60b31a8ad560bd4d2d7d2fc67f51493c1f"
+    },
+    "knowledge/instruments/forex_pair_playbook.md": {
+      "bytes": 4155,
+      "sha256": "1469fc2bc7539fcebe3b8dd76aecbe488f5f684ba736f0c254878b78cd555fd9"
+    },
+    "knowledge/instruments/xagusd_playbook.md": {
+      "bytes": 3528,
+      "sha256": "68ad4d94e822a470d2a8d4acba2433594e8726122cb873e00c3474f3cf3d3421"
+    },
+    "knowledge/instruments/xauusd_playbook.md": {
+      "bytes": 4068,
+      "sha256": "49cb46fd5d1275558ad88b012cb72c341b60ac28c9275067b6f49d18817c2e59"
+    },
+    "knowledge/macro/forex_macro_knowledge.md": {
+      "bytes": 3005,
+      "sha256": "3c4fdf5daeeb88952587b8dab6ffecc4e2204443aec2036b97fdfac4c2a7ce07"
+    },
+    "knowledge/macro/live_macro_model.md": {
+      "bytes": 7919,
+      "sha256": "7a44646a8dff684fc5abcc8e68cb2c838791a98c503c84a852348005e6477f68"
+    },
+    "knowledge/market_structure/institutional_market_concepts.md": {
+      "bytes": 3839,
+      "sha256": "dd85aa5b3158f5828716dbde65b50fc2670a483c9792b3bf30640cb6bad5f172"
+    },
+    "knowledge/market_structure/operational_definitions.md": {
+      "bytes": 7223,
+      "sha256": "be92027f63f9e21518a0205f86a2ef84532e73d51fb6dd0169c666022e1c1ef4"
+    },
+    "knowledge/patterns/candlestick_encyclopedia.md": {
+      "bytes": 2200,
+      "sha256": "8bcb0e8bd7dcb689aa4f0232da413a360b11d0a49dae472834fa41cd28ec0cc1"
+    },
+    "ontology/entities.yaml": {
+      "bytes": 14733,
+      "sha256": "0ad7e99f37d6ec2dec510c93219377c9742182b6ef87d51e5703058c7c4b2560"
+    },
+    "ontology/glossary.yaml": {
+      "bytes": 8669,
+      "sha256": "622714f0efcfd92deb82212e0e9bacb90c9b66c5d6b334404db5d26c052c8929"
+    },
+    "ontology/relations.yaml": {
+      "bytes": 730,
+      "sha256": "b79b9e852febc1703eaa080e2d82f0afedcd582888b49ccbe0959f4ffa536f60"
+    },
+    "rules/v2/calendar.yaml": {
+      "bytes": 736,
+      "sha256": "83c95c83ce3a302e16f82957aebc66a31a3804d5ea97b9ad22beb10d0c9ea7ee"
+    },
+    "rules/v2/causality.yaml": {
+      "bytes": 996,
+      "sha256": "cbb2108aed6b88ce56fef6ad782c988d1cae6409085e5d53056799a8b2e661a5"
+    },
+    "rules/v2/data_quality.yaml": {
+      "bytes": 779,
+      "sha256": "e227c7105f0b8d79c37c722005422215765ec12dd07d860089a5d2f407a10baa"
+    },
+    "rules/v2/decision_policy.yaml": {
+      "bytes": 3270,
+      "sha256": "6c1608f06caed30331e7e7aecfac8ec50085d0bf6e5d271168cf25a71da1f06b"
+    },
+    "rules/v2/migration_v1.yaml": {
+      "bytes": 912,
+      "sha256": "66bdd66cae9a0c87e999765b3996b9f6ba40d86db3ff9c7fb904ddb1edcad082"
+    },
+    "rules/v2/risk.yaml": {
+      "bytes": 944,
+      "sha256": "f2779a60059b2e41b0ef80a6d3819db60ac6cdf783eb70134cde34fac2988132"
+    },
+    "rules/v2/scoring.yaml": {
+      "bytes": 2988,
+      "sha256": "4ef12ff76763263c49e4cd9964cf37c2f77b40b276b519a27818718c0bb2727a"
+    },
+    "schemas/agent_output.schema.json": {
+      "bytes": 4534,
+      "sha256": "f71fba455b5c5327f46a43728d8e172be7befd4bc939f290947e1933444930e9"
+    },
+    "schemas/market_snapshot.schema.json": {
+      "bytes": 9647,
+      "sha256": "8096ecd614a67387e7cfe1fdc199d99ec97a608218ef0095b1fd02834eddc023"
+    }
+  },
+  "generator": "scripts/build_kb.py",
+  "schema_version": "2.0.0"
+}

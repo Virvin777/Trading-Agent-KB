@@ -1,0 +1,24 @@
+schema_version: 2.0.0
+normative: true
+required_feeds: [prices, calendar]
+freshness:
+  formula: "age_seconds = decision_time - observed_at"
+  valid_when: "0 <= age_seconds <= ttl_seconds"
+  boundary: inclusive
+  future_observation_action: NO_TRADE
+source_status:
+  accepted: [ok]
+  vetoed: [missing, stale, partial, error]
+completeness:
+  valid_when: "data_quality.complete == true and data_quality.partial == false"
+  contradiction_action: NO_TRADE
+clock_skew:
+  formula: "absolute(provider_clock - engine_clock)"
+  valid_when: "clock_skew_seconds <= max_clock_skew_seconds"
+fail_closed:
+  missing_required_field: NO_TRADE
+  missing_mandatory_feed: NO_TRADE
+  stale_mandatory_feed: NO_TRADE
+  partial_snapshot: NO_TRADE
+  exceeded_clock_skew: NO_TRADE
+  unknown_status: NO_TRADE

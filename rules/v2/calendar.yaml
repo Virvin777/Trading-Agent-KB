@@ -1,0 +1,28 @@
+schema_version: 2.0.0
+normative: true
+timezone: UTC
+calendar_feed:
+  mandatory: true
+  ttl_source: source.ttl_seconds
+  freshness_basis: source.observed_at
+missing_or_stale_action: NO_TRADE
+event_lifecycle: [scheduled, active, released, revised, cancelled]
+blackout_windows_minutes:
+  tier_1: {pre: 30, post: 30}
+  tier_2: {pre: 15, post: 15}
+  tier_3: {pre: 5, post: 5}
+window_semantics:
+  interval: closed
+  anchor:
+    scheduled: scheduled_at
+    active: scheduled_at
+    released: released_at
+    revised: revised_at
+  affected_only: true
+lifecycle_actions:
+  scheduled: apply_tier_window
+  active: NO_TRADE
+  released: apply_post_window
+  revised: restart_post_window
+  cancelled: ignore
+unknown_tier_or_lifecycle_action: NO_TRADE

@@ -1,0 +1,25 @@
+schema_version: 2.0.0
+normative: true
+units: percent_of_current_equity
+limits_percent:
+  per_trade: 1.0
+  portfolio_open_risk: 3.0
+  correlated_cluster_risk: 1.5
+  daily_loss: 2.0
+  weekly_loss: 5.0
+max_open_positions: 5
+max_consecutive_losses: 3
+limit_semantics:
+  prospective: true
+  comparison: "reject when projected value > limit; loss limits reject when current value >= limit"
+  correlated_exposure: "sum absolute stop risk for positions and candidate sharing a configured correlation cluster"
+  unknown_cluster_action: NO_TRADE
+net_rr:
+  minimum: 2.0
+  formula: "(gross_reward - total_costs) / (gross_risk + total_costs)"
+  total_costs: [spread, commission, slippage, swap_roll]
+  cost_unit: price_per_unit_round_trip
+  swap_roll_applicability: "required field; zero only when audited holding horizon has no swap/roll charge"
+  price_basis: one_unit_round_trip
+  missing_cost_action: NO_TRADE
+  nonpositive_denominator_action: NO_TRADE

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trading-agent-kb.local/schemas/agent_output.schema.json",
+  "title": "Trading Agent Decision Output v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "snapshot_id", "decision_time", "decision", "setup_quality_score", "quality_band", "rules_passed", "rules_failed", "vetoes", "warnings", "explanation"],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "snapshot_id": {"type": "string", "minLength": 1},
+    "decision_time": {"type": "string", "format": "date-time"},
+    "decision": {"enum": ["BUY", "SELL", "WAIT", "NO_TRADE"]},
+    "setup_quality_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "quality_band": {"enum": ["reject", "watch", "medium", "high", "elite"]},
+    "risk_percent": {"type": "number", "exclusiveMinimum": 0},
+    "entry": {"type": "number", "exclusiveMinimum": 0},
+    "stop_loss": {"type": "number", "exclusiveMinimum": 0},
+    "targets": {"type": "array", "minItems": 1, "items": {"type": "number", "exclusiveMinimum": 0}},
+    "costs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["unit", "spread", "commission", "slippage", "swap_roll"],
+      "properties": {
+        "unit": {"const": "price_per_unit_round_trip"},
+        "spread": {"type": "number", "minimum": 0},
+        "commission": {"type": "number", "minimum": 0},
+        "slippage": {"type": "number", "minimum": 0},
+        "swap_roll": {"type": "number", "minimum": 0}
+      }
+    },
+    "gross_rr": {"type": "number", "minimum": 0},
+    "net_rr": {"type": "number", "minimum": 2.0},
+    "rules_passed": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "rules_failed": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "vetoes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "warnings": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "explanation": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"quality_band": {"const": "reject"}}, "required": ["quality_band"]},
+      "then": {"properties": {"setup_quality_score": {"minimum": 0, "exclusiveMaximum": 60}, "decision": {"const": "NO_TRADE"}}}
+    },
+    {
+      "if": {"properties": {"quality_band": {"const": "watch"}}, "required": ["quality_band"]},
+      "then": {"properties": {"setup_quality_score": {"minimum": 60, "exclusiveMaximum": 70}, "decision": {"const": "WAIT"}}}
+    },
+    {
+      "if": {"properties": {"quality_band": {"const": "medium"}}, "required": ["quality_band"]},
+      "then": {"properties": {"setup_quality_score": {"minimum": 70, "exclusiveMaximum": 80}, "decision": {"enum": ["BUY", "SELL", "WAIT"]}}}
+    },
+    {
+      "if": {"properties": {"quality_band": {"const": "high"}}, "required": ["quality_band"]},
+      "then": {"properties": {"setup_quality_score": {"minimum": 80, "exclusiveMaximum": 90}, "decision": {"enum": ["BUY", "SELL", "WAIT"]}}}
+    },
+    {
+      "if": {"properties": {"quality_band": {"const": "elite"}}, "required": ["quality_band"]},
+      "then": {"properties": {"setup_quality_score": {"minimum": 90, "maximum": 100}, "decision": {"enum": ["BUY", "SELL", "WAIT"]}}}
+    },
+    {
+      "if": {
+        "properties": {
+          "decision": {"const": "WAIT"},
+          "quality_band": {"enum": ["medium", "high", "elite"]}
+        },
+        "required": ["decision", "quality_band"]
+      },
+      "then": {"properties": {"warnings": {"contains": {"const": "NO_EXECUTABLE_SETUP"}}}}
+    },
+    {
+      "if": {"properties": {"decision": {"enum": ["BUY", "SELL"]}}, "required": ["decision"]},
+      "then": {
+        "required": ["risk_percent", "entry", "stop_loss", "targets", "costs", "gross_rr", "net_rr"],
+        "properties": {"vetoes": {"maxItems": 0}}
+      }
+    },
+    {
+      "if": {"properties": {"decision": {"enum": ["WAIT", "NO_TRADE"]}}, "required": ["decision"]},
+      "then": {
+        "not": {"anyOf": [
+          {"required": ["risk_percent"]}, {"required": ["entry"]}, {"required": ["stop_loss"]},
+          {"required": ["targets"]}, {"required": ["costs"]}, {"required": ["gross_rr"]}, {"required": ["net_rr"]}
+        ]}
+      }
+    },
+    {
+      "if": {"properties": {"decision": {"const": "NO_TRADE"}}, "required": ["decision"]},
+      "then": {"properties": {"quality_band": {"const": "reject"}, "vetoes": {"minItems": 1}}}
+    }
+  ]
+}

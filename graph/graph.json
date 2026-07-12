@@ -1,829 +1,1681 @@
 {
-  "nodes": [
-    {
-      "id": "trading_agent_core_foundations",
-      "label": "Trading Agent Core Foundations",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "core_principles",
-      "label": "Core principles",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "market_regimes",
-      "label": "Market regimes",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "trend",
-      "label": "Trend",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "range",
-      "label": "Range",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "expansion",
-      "label": "Expansion",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "compression",
-      "label": "Compression",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "pattern_scoring",
-      "label": "Pattern scoring",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "hammer",
-      "label": "Hammer",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "bullish_engulfing",
-      "label": "Bullish Engulfing",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "news_filter",
-      "label": "News filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "risk",
-      "label": "Risk",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "agent_rule",
-      "label": "Agent rule",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "roadmap",
-      "label": "Roadmap",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "candlestick_encyclopedia_agent_edition",
-      "label": "Candlestick Encyclopedia (Agent Edition)",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "standard_schema",
-      "label": "Standard Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "inverted_hammer",
-      "label": "Inverted Hammer",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "hanging_man",
-      "label": "Hanging Man",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "shooting_star",
-      "label": "Shooting Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "bearish_engulfing",
-      "label": "Bearish Engulfing",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "harami",
-      "label": "Harami",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "piercing_line",
-      "label": "Piercing Line",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "dark_cloud_cover",
-      "label": "Dark Cloud Cover",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "morning_star",
-      "label": "Morning Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "evening_star",
-      "label": "Evening Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "doji",
-      "label": "Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "dragonfly_doji",
-      "label": "Dragonfly Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "gravestone_doji",
-      "label": "Gravestone Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "three_white_soldiers",
-      "label": "Three White Soldiers",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "three_black_crows",
-      "label": "Three Black Crows",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "universal_confirmation_matrix",
-      "label": "Universal Confirmation Matrix",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "pattern_priority",
-      "label": "Pattern Priority",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "forex_macro_knowledge_agent_edition",
-      "label": "Forex Macro Knowledge (Agent Edition)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "objective",
-      "label": "Objective",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "1_macro_priority",
-      "label": "1. Macro Priority",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "2_central_banks",
-      "label": "2. Central Banks",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "federal_reserve_usd",
-      "label": "Federal Reserve (USD)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "ecb_eur",
-      "label": "ECB (EUR)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_england",
-      "label": "Bank of England",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_japan",
-      "label": "Bank of Japan",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "snb",
-      "label": "SNB",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "rba",
-      "label": "RBA",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "rbnz",
-      "label": "RBNZ",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_canada",
-      "label": "Bank of Canada",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "3_trading_sessions",
-      "label": "3. Trading Sessions",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "4_currency_characteristics",
-      "label": "4. Currency Characteristics",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "5_correlations",
-      "label": "5. Correlations",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "6_news_engine",
-      "label": "6. News Engine",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "7_volatility_regimes",
-      "label": "7. Volatility Regimes",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "8_macro_score",
-      "label": "8. Macro Score",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "9_agent_rules",
-      "label": "9. Agent Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "trade_execution_risk_management_agent_edition",
-      "label": "Trade Execution & Risk Management (Agent Edition)",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "1_execution_pipeline",
-      "label": "1. Execution Pipeline",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "2_position_sizing",
-      "label": "2. Position Sizing",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "3_stop_loss",
-      "label": "3. Stop Loss",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "4_take_profit",
-      "label": "4. Take Profit",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "5_trade_management",
-      "label": "5. Trade Management",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "6_trailing_stop",
-      "label": "6. Trailing Stop",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "7_daily_risk_limits",
-      "label": "7. Daily Risk Limits",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "8_trading_journal",
-      "label": "8. Trading Journal",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "9_quality_score",
-      "label": "9. Quality Score",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "10_agent_safety_rules",
-      "label": "10. Agent Safety Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "11_post_trade_review",
-      "label": "11. Post-Trade Review",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "12_output_schema",
-      "label": "12. Output Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "quantitative_filters_multi_factor_signal_model_agent_edition",
-      "label": "Quantitative Filters & Multi-Factor Signal Model (Agent Edition)",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "purpose",
-      "label": "Purpose",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "1_indicator_hierarchy",
-      "label": "1. Indicator Hierarchy",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "2_ema_filter",
-      "label": "2. EMA Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "3_atr_filter",
-      "label": "3. ATR Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "4_adx_filter",
-      "label": "4. ADX Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "5_rsi",
-      "label": "5. RSI",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "6_macd",
-      "label": "6. MACD",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "7_vwap",
-      "label": "7. VWAP",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "8_volume_analysis",
-      "label": "8. Volume Analysis",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "9_volume_profile",
-      "label": "9. Volume Profile",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "10_cumulative_volume_delta_cvd",
-      "label": "10. Cumulative Volume Delta (CVD)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "11_multi_timeframe_matrix",
-      "label": "11. Multi-Timeframe Matrix",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "12_composite_confidence_score",
-      "label": "12. Composite Confidence Score",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "13_dynamic_position_sizing",
-      "label": "13. Dynamic Position Sizing",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "14_ai_decision_output",
-      "label": "14. AI Decision Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "institutional_market_concepts_agent_edition",
-      "label": "Institutional Market Concepts (Agent Edition)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "scope",
-      "label": "Scope",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "1_market_structure",
-      "label": "1. Market Structure",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "2_break_of_structure_bos",
-      "label": "2. Break of Structure (BOS)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "3_change_of_character_choch",
-      "label": "3. Change of Character (CHoCH)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "4_market_structure_shift_mss",
-      "label": "4. Market Structure Shift (MSS)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "5_liquidity",
-      "label": "5. Liquidity",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "6_liquidity_sweep",
-      "label": "6. Liquidity Sweep",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "7_equal_highs_equal_lows",
-      "label": "7. Equal Highs / Equal Lows",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "8_order_blocks",
-      "label": "8. Order Blocks",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "9_breaker_blocks",
-      "label": "9. Breaker Blocks",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "10_mitigation_blocks",
-      "label": "10. Mitigation Blocks",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "11_fair_value_gap_fvg",
-      "label": "11. Fair Value Gap (FVG)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "12_premium_discount",
-      "label": "12. Premium / Discount",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "13_kill_zones",
-      "label": "13. Kill Zones",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "14_auction_market_theory",
-      "label": "14. Auction Market Theory",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "15_order_flow_concepts",
-      "label": "15. Order Flow Concepts",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "16_institutional_confidence_model",
-      "label": "16. Institutional Confidence Model",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "17_agent_output",
-      "label": "17. Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "agent_rule_engine_if_then",
-      "label": "Agent Rule Engine (IF → THEN)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "rule_evaluation_order",
-      "label": "Rule Evaluation Order",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "safety_rules",
-      "label": "Safety Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "macro_rules",
-      "label": "Macro Rules",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "trend_rules",
-      "label": "Trend Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "structure_rules",
-      "label": "Structure Rules",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "liquidity_rules",
-      "label": "Liquidity Rules",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "pattern_rules",
-      "label": "Pattern Rules",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "quant_filters",
-      "label": "Quant Filters",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "risk_rules",
-      "label": "Risk Rules",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "execution_rules",
-      "label": "Execution Rules",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "agent_output",
-      "label": "Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "explainability",
-      "label": "Explainability",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
-    },
-    {
-      "id": "trading_knowledge_graph_agent_edition",
-      "label": "Trading Knowledge Graph (Agent Edition)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "node_types",
-      "label": "Node Types",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "core_graph",
-      "label": "Core Graph",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "relationship_types",
-      "label": "Relationship Types",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "example_edges",
-      "label": "Example Edges",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "confidence_propagation",
-      "label": "Confidence Propagation",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "agent_traversal",
-      "label": "Agent Traversal",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "graph_json_schema",
-      "label": "Graph JSON Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "explainability_graph",
-      "label": "Explainability Graph",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "future_expansion",
-      "label": "Future Expansion",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
-    },
-    {
-      "id": "canonical_json_yaml_objects",
-      "label": "Canonical JSON & YAML Objects",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "pattern_object",
-      "label": "Pattern Object",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "indicator_object",
-      "label": "Indicator Object",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "macro_event_object",
-      "label": "Macro Event Object",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "trade_setup_object",
-      "label": "Trade Setup Object",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "risk_object",
-      "label": "Risk Object",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "knowledge_node",
-      "label": "Knowledge Node",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "agent_memory_record",
-      "label": "Agent Memory Record",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "rag_chunk_metadata",
-      "label": "RAG Chunk Metadata",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "portfolio_state",
-      "label": "Portfolio State",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    },
-    {
-      "id": "unified_agent_output",
-      "label": "Unified Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
-    }
-  ],
   "edges": [
     {
-      "source": "pattern",
-      "target": "confirmation",
-      "relation": "requires_confirmation"
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l17--f37701f0764c",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l17--f37701f0764c",
+      "type": "contains"
     },
     {
-      "source": "setup",
-      "target": "invalidation_condition",
-      "relation": "invalidated_by"
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f",
+      "type": "contains"
     },
     {
-      "source": "trade_setup",
-      "target": "macro_context",
-      "relation": "filtered_by_macro"
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682",
+      "type": "contains"
     },
     {
-      "source": "trade",
-      "target": "risk_rule",
-      "relation": "managed_by_risk"
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61",
+      "type": "contains"
     },
     {
-      "source": "signal",
-      "target": "multi_factor_score",
-      "relation": "scored_by"
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l49--210267bf9d64",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l49--210267bf9d64",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l5--44794cee3e79",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l5--44794cee3e79",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a:section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20:section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63",
+      "source": "section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20",
+      "target": "section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l13--47a678fd67bf",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l13--47a678fd67bf",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l27--da4e78dfa403",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l27--da4e78dfa403",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l33--add9383cbcb9",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l33--add9383cbcb9",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l41--25da194e7fe0",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l41--25da194e7fe0",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l5--80786dfe26a5",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l5--80786dfe26a5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784:section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df",
+      "source": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784",
+      "target": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l17--afb678693dd5",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l17--afb678693dd5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l23--f0b5d549af37",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l23--f0b5d549af37",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l27--211a4828c307",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l27--211a4828c307",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l5--facaabd69c71",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l5--facaabd69c71",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d:section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l11--0111641f2bd1",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l11--0111641f2bd1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l19--3ee57eff9e67",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l19--3ee57eff9e67",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l30--64485936324e",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l30--64485936324e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l42--1df1ae77169f",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l42--1df1ae77169f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l48--5c7279a965c5",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l48--5c7279a965c5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l5--06a44d6abcdc",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l5--06a44d6abcdc",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69:section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66",
+      "source": "section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69",
+      "target": "section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l24--901762633ba2",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l24--901762633ba2",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414",
+      "type": "contains"
     }
-  ]
+  ],
+  "nodes": [
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "label": "Data Contract and Point-in-Time Causality (v2)",
+      "line": 1,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l17--f37701f0764c",
+      "label": "As-of and closed-bar rule",
+      "line": 17,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f",
+      "label": "Calendar lifecycle",
+      "line": 23,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682",
+      "label": "Deterministic execution",
+      "line": 35,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61",
+      "label": "Audit requirements",
+      "line": 45,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l49--210267bf9d64",
+      "label": "v1 migration",
+      "line": 49,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-data_contract_and_causality--l5--44794cee3e79",
+      "label": "Canonical boundary",
+      "line": 5,
+      "source_path": "knowledge/core/data_contract_and_causality.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "label": "Knowledge_Base_Part_01",
+      "line": 1,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c",
+      "label": "Roadmap",
+      "line": 103,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "label": "Market regimes",
+      "line": 15,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e",
+      "label": "Trend",
+      "line": 17,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020",
+      "label": "Range",
+      "line": 22,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4",
+      "label": "Expansion",
+      "line": 27,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "label": "Trading Agent Core Foundations",
+      "line": 3,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae",
+      "label": "Compression",
+      "line": 32,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f",
+      "label": "Pattern scoring",
+      "line": 36,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1",
+      "label": "Hammer",
+      "line": 51,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4",
+      "label": "Core principles",
+      "line": 7,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8",
+      "label": "Bullish Engulfing",
+      "line": 72,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f",
+      "label": "News filter",
+      "line": 78,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd",
+      "label": "Risk",
+      "line": 86,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5",
+      "label": "Agent rule",
+      "line": 92,
+      "source_path": "knowledge/core/trading_agent_core_foundations.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l1--aa1b3a67adce",
+      "label": "Knowledge_Base_Part_04",
+      "line": 1,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l110--40026fd020c5",
+      "label": "8. Trading Journal",
+      "line": 110,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l129--f327eaa675e9",
+      "label": "9. Quality Score",
+      "line": 129,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l143--f13ae3c774fc",
+      "label": "10. Agent Safety Rules",
+      "line": 143,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l156--016c0e5b7de8",
+      "label": "11. Post-Trade Review",
+      "line": 156,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l169--399676f86325",
+      "label": "12. Output Schema",
+      "line": 169,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l19--62f9c8cd24d2",
+      "label": "2. Position Sizing",
+      "line": 19,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20",
+      "label": "Trade Execution & Risk Management (Agent Edition)",
+      "line": 2,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l36--0163801267cd",
+      "label": "3. Stop Loss",
+      "line": 36,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63",
+      "label": "1. Execution Pipeline",
+      "line": 4,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l50--c91feb449917",
+      "label": "4. Take Profit",
+      "line": 50,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l66--5859fa404189",
+      "label": "5. Trade Management",
+      "line": 66,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l80--b595d7bb146e",
+      "label": "6. Trailing Stop",
+      "line": 80,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-execution-trade_execution_and_risk_management--l94--59b462d74437",
+      "label": "7. Daily Risk Limits",
+      "line": 94,
+      "source_path": "knowledge/execution/trade_execution_and_risk_management.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "label": "Indicator Specification (v2)",
+      "line": 1,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l13--47a678fd67bf",
+      "label": "2. Default parameter registry",
+      "line": 13,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l27--da4e78dfa403",
+      "label": "3. EMA, volatility, trend, and momentum semantics",
+      "line": 27,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l33--add9383cbcb9",
+      "label": "4. VWAP and volume family",
+      "line": 33,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l41--25da194e7fe0",
+      "label": "5. Provenance and availability",
+      "line": 41,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-indicator_specification--l5--80786dfe26a5",
+      "label": "1. Universal calculation contract",
+      "line": 5,
+      "source_path": "knowledge/indicators/indicator_specification.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l1--03277a56b56d",
+      "label": "Knowledge_Base_Part_05",
+      "line": 1,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l107--9dbe78a39e62",
+      "label": "6. MACD",
+      "line": 107,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l119--acbfbde2083a",
+      "label": "7. VWAP",
+      "line": 119,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l132--96c6d2c98d57",
+      "label": "8. Volume Analysis",
+      "line": 132,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l14--ed6ed89c8d5b",
+      "label": "1. Indicator Hierarchy",
+      "line": 14,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l145--c0231a374da7",
+      "label": "9. Volume Profile",
+      "line": 145,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l158--54993e2dda51",
+      "label": "10. Cumulative Volume Delta (CVD)",
+      "line": 158,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l170--d8785c522c65",
+      "label": "11. Multi-Timeframe Matrix",
+      "line": 170,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l194--20539a806416",
+      "label": "12. Composite Confidence Score",
+      "line": 194,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784",
+      "label": "Quantitative Filters & Multi-Factor Signal Model (Agent Edition)",
+      "line": 2,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l221--971f7d229705",
+      "label": "13. Dynamic Position Sizing",
+      "line": 221,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l237--118549c4f524",
+      "label": "14. AI Decision Output",
+      "line": 237,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l42--6cc8eaf5c39e",
+      "label": "2. EMA Filter",
+      "line": 42,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df",
+      "label": "Purpose",
+      "line": 6,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l63--d147dee9e65a",
+      "label": "3. ATR Filter",
+      "line": 63,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l78--11052a0eae7a",
+      "label": "4. ADX Filter",
+      "line": 78,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l94--56bf41c840e7",
+      "label": "5. RSI",
+      "line": 94,
+      "source_path": "knowledge/indicators/quantitative_filters_multi_factor_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "label": "Brent Operational Playbook (v2)",
+      "line": 1,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e",
+      "label": "2. Sessions, rollover, DST, holidays, and spreads",
+      "line": 11,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l17--afb678693dd5",
+      "label": "3. Specific drivers and event handling",
+      "line": 17,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l23--f0b5d549af37",
+      "label": "4. Setup and risk adjustments",
+      "line": 23,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l27--211a4828c307",
+      "label": "5. Portfolio correlation cluster",
+      "line": 27,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-brent_playbook--l5--facaabd69c71",
+      "label": "1. Instrument and contract identity",
+      "line": 5,
+      "source_path": "knowledge/instruments/brent_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "label": "Forex Pair Operational Playbook (v2)",
+      "line": 1,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c",
+      "label": "2. Sessions, rollover, DST, holidays, and costs",
+      "line": 11,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6",
+      "label": "3. Pair macro and specific drivers",
+      "line": 19,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0",
+      "label": "4. Setup and risk adjustment",
+      "line": 25,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe",
+      "label": "5. Portfolio correlation cluster",
+      "line": 29,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4",
+      "label": "1. Pair identity and mandatory data",
+      "line": 5,
+      "source_path": "knowledge/instruments/forex_pair_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "label": "XAGUSD Operational Playbook (v2)",
+      "line": 1,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86",
+      "label": "3. Specific drivers",
+      "line": 15,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7",
+      "label": "4. Setup and risk adjustments",
+      "line": 21,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e",
+      "label": "5. Portfolio correlation cluster",
+      "line": 25,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3",
+      "label": "1. Instrument and mandatory inputs",
+      "line": 5,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1",
+      "label": "2. Sessions, rollover, DST, holidays, and spread",
+      "line": 9,
+      "source_path": "knowledge/instruments/xagusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "label": "XAUUSD Operational Playbook (v2)",
+      "line": 1,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07",
+      "label": "3. Specific drivers and directional interpretation",
+      "line": 17,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f",
+      "label": "4. Setup and risk adjustments",
+      "line": 23,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9",
+      "label": "5. Portfolio correlation cluster",
+      "line": 27,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6",
+      "label": "1. Instrument and mandatory inputs",
+      "line": 5,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d",
+      "label": "2. Sessions, rollover, DST, and holidays",
+      "line": 9,
+      "source_path": "knowledge/instruments/xauusd_playbook.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l1--9e5abd677da2",
+      "label": "Knowledge_Base_Part_03",
+      "line": 1,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94",
+      "label": "RBNZ",
+      "line": 104,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe",
+      "label": "Bank of Canada",
+      "line": 113,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l122--e204b2d01c31",
+      "label": "3. Trading Sessions",
+      "line": 122,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l141--3dc66d1c670e",
+      "label": "4. Currency Characteristics",
+      "line": 141,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l168--f66f572244bd",
+      "label": "5. Correlations",
+      "line": 168,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l184--96d5a744b37d",
+      "label": "6. News Engine",
+      "line": 184,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l198--2639fc341926",
+      "label": "7. Volatility Regimes",
+      "line": 198,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d",
+      "label": "Forex Macro Knowledge (Agent Edition)",
+      "line": 2,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l211--b575b9d5e3da",
+      "label": "8. Macro Score",
+      "line": 211,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l225--664ea42c034f",
+      "label": "9. Agent Rules",
+      "line": 225,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "label": "2. Central Banks",
+      "line": 35,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1",
+      "label": "Federal Reserve (USD)",
+      "line": 37,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e",
+      "label": "ECB (EUR)",
+      "line": 55,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3",
+      "label": "Objective",
+      "line": 6,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2",
+      "label": "Bank of England",
+      "line": 65,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8",
+      "label": "Bank of Japan",
+      "line": 77,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973",
+      "label": "SNB",
+      "line": 88,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l9--523b19a52151",
+      "label": "1. Macro Priority",
+      "line": 9,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077",
+      "label": "RBA",
+      "line": 94,
+      "source_path": "knowledge/macro/forex_macro_knowledge.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "label": "Live Macro Model (v2)",
+      "line": 1,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l11--0111641f2bd1",
+      "label": "2. Event lifecycle, surprise, and revisions",
+      "line": 11,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l19--3ee57eff9e67",
+      "label": "3. Rates, yields, DXY, and transformations",
+      "line": 19,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l30--64485936324e",
+      "label": "4. Decay, component normalization, and currency scores",
+      "line": 30,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l42--1df1ae77169f",
+      "label": "5. Dynamic correlations and significance",
+      "line": 42,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l48--5c7279a965c5",
+      "label": "6. Regime state, hysteresis, and state changes",
+      "line": 48,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l5--06a44d6abcdc",
+      "label": "1. Macro provider registry contract",
+      "line": 5,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe",
+      "label": "7. Currency driver registry",
+      "line": 54,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6",
+      "label": "8. Decision and audit policy",
+      "line": 58,
+      "source_path": "knowledge/macro/live_macro_model.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l1--23d3981c8f51",
+      "label": "Knowledge_Base_Part_06",
+      "line": 1,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l102--c4a1c293d568",
+      "label": "8. Order Blocks",
+      "line": 102,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l116--bb43fc89073e",
+      "label": "9. Breaker Blocks",
+      "line": 116,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l124--124222a96d14",
+      "label": "10. Mitigation Blocks",
+      "line": 124,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l13--afcba2307549",
+      "label": "1. Market Structure",
+      "line": 13,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l134--bbee2d94475b",
+      "label": "11. Fair Value Gap (FVG)",
+      "line": 134,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l147--46f2f2ed9048",
+      "label": "12. Premium / Discount",
+      "line": 147,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l161--e226b1e6184e",
+      "label": "13. Kill Zones",
+      "line": 161,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l173--c8600b25fe0c",
+      "label": "14. Auction Market Theory",
+      "line": 173,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l185--96363e8d83e2",
+      "label": "15. Order Flow Concepts",
+      "line": 185,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l197--12fdf7e4ba4d",
+      "label": "16. Institutional Confidence Model",
+      "line": 197,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69",
+      "label": "Institutional Market Concepts (Agent Edition)",
+      "line": 2,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l215--993a91972264",
+      "label": "17. Agent Output",
+      "line": 215,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l30--c805ca01b215",
+      "label": "2. Break of Structure (BOS)",
+      "line": 30,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l48--24691138c9bd",
+      "label": "3. Change of Character (CHoCH)",
+      "line": 48,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l58--23631caa56a1",
+      "label": "4. Market Structure Shift (MSS)",
+      "line": 58,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66",
+      "label": "Scope",
+      "line": 6,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l69--c07e1a130d2f",
+      "label": "5. Liquidity",
+      "line": 69,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l82--0ca4ff6aefc2",
+      "label": "6. Liquidity Sweep",
+      "line": 82,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-institutional_market_concepts--l93--cc019a83d12f",
+      "label": "7. Equal Highs / Equal Lows",
+      "line": 93,
+      "source_path": "knowledge/market_structure/institutional_market_concepts.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "label": "Operational Market-Structure Definitions (v2)",
+      "line": 1,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd",
+      "label": "2. Causal pivot algorithm",
+      "line": 18,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l24--901762633ba2",
+      "label": "3. BOS, CHoCH, and MSS",
+      "line": 24,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3",
+      "label": "4. Liquidity sweep and equal levels",
+      "line": 34,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53",
+      "label": "5. Order blocks",
+      "line": 40,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3",
+      "label": "6. Fair value gap (FVG)",
+      "line": 46,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f",
+      "label": "1. Common data and closed-bar-only contract",
+      "line": 5,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82",
+      "label": "7. Dealing range, premium, and discount",
+      "line": 52,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857",
+      "label": "8. Multi-timeframe and audit precedence",
+      "line": 58,
+      "source_path": "knowledge/market_structure/operational_definitions.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l1--f30597c5c593",
+      "label": "Knowledge_Base_Part_02",
+      "line": 1,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f",
+      "label": "Evening Star",
+      "line": 103,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d",
+      "label": "Doji",
+      "line": 108,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f",
+      "label": "Dragonfly Doji",
+      "line": 122,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460",
+      "label": "Gravestone Doji",
+      "line": 128,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104",
+      "label": "Three White Soldiers",
+      "line": 134,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087",
+      "label": "Three Black Crows",
+      "line": 140,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l145--0687c10f5ef3",
+      "label": "Universal Confirmation Matrix",
+      "line": 145,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l163--0a9e55ffc956",
+      "label": "Pattern Priority",
+      "line": 163,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7",
+      "label": "Hammer",
+      "line": 19,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "label": "Candlestick Encyclopedia (Agent Edition)",
+      "line": 2,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48",
+      "label": "Standard Schema",
+      "line": 4,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000",
+      "label": "Inverted Hammer",
+      "line": 40,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6",
+      "label": "Hanging Man",
+      "line": 47,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b",
+      "label": "Shooting Star",
+      "line": 53,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98",
+      "label": "Bullish Engulfing",
+      "line": 64,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac",
+      "label": "Bearish Engulfing",
+      "line": 75,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345",
+      "label": "Harami",
+      "line": 80,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834",
+      "label": "Piercing Line",
+      "line": 86,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483",
+      "label": "Dark Cloud Cover",
+      "line": 92,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    },
+    {
+      "id": "section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414",
+      "label": "Morning Star",
+      "line": 97,
+      "source_path": "knowledge/patterns/candlestick_encyclopedia.md",
+      "type": "section"
+    }
+  ],
+  "schema_version": "2.0.0"
 }

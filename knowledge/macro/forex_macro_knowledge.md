@@ -1,6 +1,8 @@
 # Knowledge_Base_Part_03
 # Forex Macro Knowledge (Agent Edition)
 
+> **v2 precedence:** This note is preserved as qualitative legacy context. For point-in-time providers, event vintages, surprise/decay, dynamic regimes, currency scores, and pair differentials, use [Live Macro Model v2](live_macro_model.md). The v2 normative specification takes precedence over conflicting heuristics, scores, sessions, and actions below; `schemas/*.schema.json` and `rules/v2/*.yaml` remain authoritative.
+
 ## Objective
 Transform macroeconomic information into machine-readable trading context.
 

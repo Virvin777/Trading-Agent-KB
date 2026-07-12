@@ -1,0 +1,47 @@
+schema_version: 2.0.0
+normative: true
+score_name: setup_quality_score
+minimum_score: 0
+maximum_score: 100
+aggregation: "sum(min(group unique-evidence sum, group cap))"
+unknown_signal_action: NO_TRADE
+duplicate_signal_action: NO_TRADE
+evidence_policy: "A signal_id, evidence_id, or non-null exclusivity_group may contribute at most once."
+non_scoring_gates:
+  closed_bar_confirmation: "Causality prerequisite only; never awards points."
+  stop_outside_noise: "Mandatory veto: false or absent for an executable setup is NO_TRADE."
+groups:
+  - id: context
+    cap: 25
+    signals:
+      - {id: higher_timeframe_alignment, points: 15, semantics: "Candidate direction equals the closed higher-timeframe trend algorithm output."}
+      - {id: regime_supports_setup, points: 10, semantics: "Declared regime classifier permits this setup family and direction."}
+      - {id: macro_alignment, points: 10, semantics: "Point-in-time macro model supports direction; all declared macro feeds are mandatory."}
+  - id: structure
+    cap: 25
+    signals:
+      - {id: confirmed_bos_or_choch, points: 15, semantics: "Closed-bar BOS confirms direction; CHoCH alone is reversal context and requires displacement confirmation."}
+      - {id: displacement, points: 10, semantics: "Closed range/body exceeds the declared displacement threshold in candidate direction."}
+      - {id: valid_structure_location, points: 10, semantics: "Entry is inside the algorithm-declared structural location bounds."}
+  - id: liquidity
+    cap: 20
+    signals:
+      - {id: directional_liquidity_sweep, points: 12, semantics: "A closed bar swept and rejected the declared opposing liquidity level."}
+      - {id: liquidity_target_identified, points: 8, semantics: "Target references a known, unconsumed liquidity level in candidate direction."}
+      - {id: session_liquidity_support, points: 5, semantics: "Canonical open session has sufficient declared liquidity ratio."}
+  - id: confirmation
+    cap: 20
+    signals:
+      - {id: momentum_confirmation, points: 10, semantics: "Versioned momentum calculation crossed its declared directional threshold on closed data."}
+      - {id: volume_confirmation, points: 10, semantics: "Versioned volume calculation exceeds its declared baseline on closed data."}
+  - id: execution_quality
+    cap: 10
+    signals:
+      - {id: spread_normal, points: 10, semantics: "Canonical quote spread ratio is at or below the declared normal threshold."}
+      - {id: favorable_session, points: 3, semantics: "Canonical open session is in the instrument's declared preferred window."}
+bands:
+  - {id: reject, min_inclusive: 0, max_exclusive: 60, action: NO_TRADE}
+  - {id: watch, min_inclusive: 60, max_exclusive: 70, action: WAIT}
+  - {id: medium, min_inclusive: 70, max_exclusive: 80, action: TRADE_IF_ALL_GATES_PASS}
+  - {id: high, min_inclusive: 80, max_exclusive: 90, action: TRADE_IF_ALL_GATES_PASS}
+  - {id: elite, min_inclusive: 90, max_inclusive: 100, action: TRADE_IF_ALL_GATES_PASS}

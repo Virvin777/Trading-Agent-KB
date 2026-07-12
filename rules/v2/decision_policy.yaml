@@ -1,0 +1,39 @@
+schema_version: 2.0.0
+normative: true
+policy_id: deterministic_fail_closed_v2
+stop_after_veto: true
+default_on_error: NO_TRADE
+evaluation_order:
+  - input_schema
+  - data_quality
+  - calendar
+  - causality
+  - safety
+  - portfolio
+  - net_rr
+  - scoring
+  - decision
+tie_breaking: "not applicable: veto priority is unique and scoring signals are boolean IDs evaluated once"
+veto_rules:
+  - {priority: 10, id: INPUT_SCHEMA_INVALID, when: "snapshot fails canonical JSON Schema", action: NO_TRADE}
+  - {priority: 20, id: MANDATORY_FEED_MISSING, when: "required feed absent or mandatory feed status is missing/error", action: NO_TRADE}
+  - {priority: 30, id: MANDATORY_FEED_STALE, when: "decision_time - source.observed_at > source.ttl_seconds or source status is stale", action: NO_TRADE}
+  - {priority: 40, id: CLOCK_SKEW_EXCEEDED, when: "data_quality.clock_skew_seconds > data_quality.max_clock_skew_seconds", action: NO_TRADE}
+  - {priority: 50, id: PARTIAL_SNAPSHOT, when: "data_quality.complete is false, data_quality.partial is true, or mandatory source status is partial", action: NO_TRADE}
+  - {priority: 60, id: CALENDAR_MISSING_OR_STALE, when: "calendar status is not current or its mandatory source is unavailable/stale", action: NO_TRADE}
+  - {priority: 70, id: EVENT_BLACKOUT_ACTIVE, when: "affected instrument is inside inclusive tier pre/post window or lifecycle is active", action: NO_TRADE}
+  - {priority: 80, id: UNCLOSED_BAR, when: "any bar consumed by a signal has is_closed != true or close_time > as_of", action: NO_TRADE}
+  - {priority: 85, id: UNKNOWN_SIGNAL_DEPENDENCY, when: "a signal references a bar_id absent from the canonical snapshot", action: NO_TRADE}
+  - {priority: 90, id: LOOKAHEAD_DATA, when: "as_of > decision_time or any consumed observation/event release timestamp > as_of", action: NO_TRADE}
+  - {priority: 100, id: MARKET_CLOSED, when: "market is not executable", action: NO_TRADE}
+  - {priority: 110, id: LOSS_LIMIT_REACHED, when: "daily or weekly loss limit has been reached", action: NO_TRADE}
+  - {priority: 115, id: CONSECUTIVE_LOSS_LIMIT_REACHED, when: "configured consecutive loss limit has been reached", action: NO_TRADE}
+  - {priority: 118, id: INVALID_ORDER_FIELDS, when: "candidate direction, entry, stop, and target geometry is not executable", action: NO_TRADE}
+  - {priority: 119, id: STOP_INSIDE_NOISE, when: "an executable candidate lacks an affirmative stop_outside_noise gate", action: NO_TRADE}
+  - {priority: 120, id: PORTFOLIO_LIMIT_EXCEEDED, when: "candidate projected per-trade/open risk or position count exceeds limit", action: NO_TRADE}
+  - {priority: 130, id: CORRELATED_LIMIT_EXCEEDED, when: "candidate projected correlated cluster risk exceeds limit", action: NO_TRADE}
+  - {priority: 140, id: NET_RR_BELOW_MINIMUM, when: "cost inputs missing or computed net_rr < configured minimum", action: NO_TRADE}
+post_veto_rules:
+  - "If a veto fires, emit NO_TRADE with that veto ID and do not evaluate any lower-priority gate, score, size, or order field."
+  - "If no veto fires, compute setup_quality_score exactly once, map it to exactly one band, then apply the band's action."
+  - "BUY/SELL direction comes from the validated setup; absent or ambiguous direction produces WAIT, never an inferred trade."

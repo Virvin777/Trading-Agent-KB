@@ -1,6 +1,8 @@
 # Knowledge_Base_Part_05
 # Quantitative Filters & Multi-Factor Signal Model (Agent Edition)
 
+> **v2 precedence:** This note remains non-normative background. For reproducible calculations, source/timezone/warm-up rules, and availability handling, use [Indicator Specification v2](indicator_specification.md). The v2 normative specification takes precedence over conflicting defaults, composite scores, sizing, and outputs below; `schemas/*.schema.json` and `rules/v2/*.yaml` remain authoritative.
+
 ## Purpose
 
 This module defines quantitative filters that increase or decrease confidence

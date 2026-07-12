@@ -1,0 +1,21 @@
+schema_version: 2.0.0
+normative: true
+time_basis: UTC
+as_of_contract:
+  condition: "as_of <= decision_time"
+  violation_action: NO_TRADE
+closed_bar_contract:
+  consumed_bar_condition: "is_closed == true and close_time <= as_of"
+  unclosed_bar_action: NO_TRADE
+observation_contract:
+  condition: "every consumed observed_at, released_at, revised_at, and received_at <= as_of"
+  future_dated_action: NO_TRADE
+feature_contract:
+  condition: "each signal declares observed_at, source_feed, provenance, and one or more bar_dependencies; each dependency resolves to a canonical bar whose window ends at or before as_of"
+  unknown_dependency_action: NO_TRADE
+  incomplete_warmup_action: NO_TRADE
+calendar_contract:
+  scheduled_information: "name, tier, scheduled_at, affected_assets may be used once received_at <= as_of"
+  release_information: "actual/released/revised values may be used only when their corresponding timestamp <= as_of"
+  violation_action: NO_TRADE
+unknown_timestamp_action: NO_TRADE

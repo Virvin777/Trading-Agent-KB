@@ -1,100 +1,94 @@
 {
   "patterns": [
     {
-      "id": "hammer",
-      "name": "Hammer",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "inverted_hammer",
-      "name": "Inverted Hammer",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "hanging_man",
-      "name": "Hanging Man",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "shooting_star",
-      "name": "Shooting Star",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "id": "bearish_engulfing",
+      "name": "Bearish Engulfing",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     },
     {
       "id": "bullish_engulfing",
       "name": "Bullish Engulfing",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
     },
     {
-      "id": "bearish_engulfing",
-      "name": "Bearish Engulfing",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "harami",
-      "name": "Harami",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "piercing_line",
-      "name": "Piercing Line",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "dark_cloud_cover",
-      "name": "Dark Cloud Cover",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "morning_star",
-      "name": "Morning Star",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "evening_star",
-      "name": "Evening Star",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "id": "candlestick_encyclopedia_agent_edition",
+      "name": "Candlestick Encyclopedia (Agent Edition)",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     },
     {
       "id": "doji",
       "name": "Doji",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     },
     {
       "id": "dragonfly_doji",
       "name": "Dragonfly Doji",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "evening_star",
+      "name": "Evening Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     },
     {
       "id": "gravestone_doji",
       "name": "Gravestone Doji",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     },
     {
-      "id": "three_white_soldiers",
-      "name": "Three White Soldiers",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "id": "hammer",
+      "name": "Hammer",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
     },
     {
-      "id": "three_black_crows",
-      "name": "Three Black Crows",
-      "category": "candlestick",
-      "source": "Knowledge_Base_Part_02.md"
+      "id": "inverted_hammer",
+      "name": "Inverted Hammer",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "morning_star",
+      "name": "Morning Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_object",
+      "name": "Pattern Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_priority",
+      "name": "Pattern Priority",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_rules",
+      "name": "Pattern Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_scoring",
+      "name": "Pattern scoring",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
+    },
+    {
+      "id": "shooting_star",
+      "name": "Shooting Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
     }
   ]
 }

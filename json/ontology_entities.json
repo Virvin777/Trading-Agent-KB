@@ -1,802 +1,802 @@
 {
   "entities": [
     {
-      "id": "trading_agent_core_foundations",
-      "name": "Trading Agent Core Foundations",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "core_principles",
-      "name": "Core principles",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "market_regimes",
-      "name": "Market regimes",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "trend",
-      "name": "Trend",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "range",
-      "name": "Range",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "expansion",
-      "name": "Expansion",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "compression",
-      "name": "Compression",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "pattern_scoring",
-      "name": "Pattern scoring",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "hammer",
-      "name": "Hammer",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "bullish_engulfing",
-      "name": "Bullish Engulfing",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "news_filter",
-      "name": "News filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "risk",
-      "name": "Risk",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "agent_rule",
-      "name": "Agent rule",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "roadmap",
-      "name": "Roadmap",
-      "type": "general",
-      "source": "Knowledge_Base_Part_01.md"
-    },
-    {
-      "id": "candlestick_encyclopedia_agent_edition",
-      "name": "Candlestick Encyclopedia (Agent Edition)",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "standard_schema",
-      "name": "Standard Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "inverted_hammer",
-      "name": "Inverted Hammer",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "hanging_man",
-      "name": "Hanging Man",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "shooting_star",
-      "name": "Shooting Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "bearish_engulfing",
-      "name": "Bearish Engulfing",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "harami",
-      "name": "Harami",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "piercing_line",
-      "name": "Piercing Line",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "dark_cloud_cover",
-      "name": "Dark Cloud Cover",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "morning_star",
-      "name": "Morning Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "evening_star",
-      "name": "Evening Star",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "doji",
-      "name": "Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "dragonfly_doji",
-      "name": "Dragonfly Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "gravestone_doji",
-      "name": "Gravestone Doji",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "three_white_soldiers",
-      "name": "Three White Soldiers",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "three_black_crows",
-      "name": "Three Black Crows",
-      "type": "general",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "universal_confirmation_matrix",
-      "name": "Universal Confirmation Matrix",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "pattern_priority",
-      "name": "Pattern Priority",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_02.md"
-    },
-    {
-      "id": "forex_macro_knowledge_agent_edition",
-      "name": "Forex Macro Knowledge (Agent Edition)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "objective",
-      "name": "Objective",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "1_macro_priority",
-      "name": "1. Macro Priority",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "2_central_banks",
-      "name": "2. Central Banks",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "federal_reserve_usd",
-      "name": "Federal Reserve (USD)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "ecb_eur",
-      "name": "ECB (EUR)",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_england",
-      "name": "Bank of England",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_japan",
-      "name": "Bank of Japan",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "snb",
-      "name": "SNB",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "rba",
-      "name": "RBA",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "rbnz",
-      "name": "RBNZ",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "bank_of_canada",
-      "name": "Bank of Canada",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "3_trading_sessions",
-      "name": "3. Trading Sessions",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "4_currency_characteristics",
-      "name": "4. Currency Characteristics",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "5_correlations",
-      "name": "5. Correlations",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "6_news_engine",
-      "name": "6. News Engine",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "7_volatility_regimes",
-      "name": "7. Volatility Regimes",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "8_macro_score",
-      "name": "8. Macro Score",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "9_agent_rules",
-      "name": "9. Agent Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_03.md"
-    },
-    {
-      "id": "trade_execution_risk_management_agent_edition",
-      "name": "Trade Execution & Risk Management (Agent Edition)",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "1_execution_pipeline",
-      "name": "1. Execution Pipeline",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "2_position_sizing",
-      "name": "2. Position Sizing",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "3_stop_loss",
-      "name": "3. Stop Loss",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "4_take_profit",
-      "name": "4. Take Profit",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "5_trade_management",
-      "name": "5. Trade Management",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "6_trailing_stop",
-      "name": "6. Trailing Stop",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "7_daily_risk_limits",
-      "name": "7. Daily Risk Limits",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "8_trading_journal",
-      "name": "8. Trading Journal",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "9_quality_score",
-      "name": "9. Quality Score",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
       "id": "10_agent_safety_rules",
       "name": "10. Agent Safety Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "11_post_trade_review",
-      "name": "11. Post-Trade Review",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "12_output_schema",
-      "name": "12. Output Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_04.md"
-    },
-    {
-      "id": "quantitative_filters_multi_factor_signal_model_agent_edition",
-      "name": "Quantitative Filters & Multi-Factor Signal Model (Agent Edition)",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "purpose",
-      "name": "Purpose",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "1_indicator_hierarchy",
-      "name": "1. Indicator Hierarchy",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "2_ema_filter",
-      "name": "2. EMA Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "3_atr_filter",
-      "name": "3. ATR Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "4_adx_filter",
-      "name": "4. ADX Filter",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "5_rsi",
-      "name": "5. RSI",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "6_macd",
-      "name": "6. MACD",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "7_vwap",
-      "name": "7. VWAP",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "8_volume_analysis",
-      "name": "8. Volume Analysis",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "9_volume_profile",
-      "name": "9. Volume Profile",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "general"
     },
     {
       "id": "10_cumulative_volume_delta_cvd",
       "name": "10. Cumulative Volume Delta (CVD)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "11_multi_timeframe_matrix",
-      "name": "11. Multi-Timeframe Matrix",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "12_composite_confidence_score",
-      "name": "12. Composite Confidence Score",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "13_dynamic_position_sizing",
-      "name": "13. Dynamic Position Sizing",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "14_ai_decision_output",
-      "name": "14. AI Decision Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_05.md"
-    },
-    {
-      "id": "institutional_market_concepts_agent_edition",
-      "name": "Institutional Market Concepts (Agent Edition)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "scope",
-      "name": "Scope",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "1_market_structure",
-      "name": "1. Market Structure",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "2_break_of_structure_bos",
-      "name": "2. Break of Structure (BOS)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "3_change_of_character_choch",
-      "name": "3. Change of Character (CHoCH)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "4_market_structure_shift_mss",
-      "name": "4. Market Structure Shift (MSS)",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "5_liquidity",
-      "name": "5. Liquidity",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "6_liquidity_sweep",
-      "name": "6. Liquidity Sweep",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "7_equal_highs_equal_lows",
-      "name": "7. Equal Highs / Equal Lows",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "8_order_blocks",
-      "name": "8. Order Blocks",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_06.md"
-    },
-    {
-      "id": "9_breaker_blocks",
-      "name": "9. Breaker Blocks",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
     },
     {
       "id": "10_mitigation_blocks",
       "name": "10. Mitigation Blocks",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
       "id": "11_fair_value_gap_fvg",
       "name": "11. Fair Value Gap (FVG)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "11_multi_timeframe_matrix",
+      "name": "11. Multi-Timeframe Matrix",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
+    },
+    {
+      "id": "11_post_trade_review",
+      "name": "11. Post-Trade Review",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "execution"
+    },
+    {
+      "id": "12_composite_confidence_score",
+      "name": "12. Composite Confidence Score",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
+    },
+    {
+      "id": "12_output_schema",
+      "name": "12. Output Schema",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "indicator"
     },
     {
       "id": "12_premium_discount",
       "name": "12. Premium / Discount",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "13_dynamic_position_sizing",
+      "name": "13. Dynamic Position Sizing",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "risk"
     },
     {
       "id": "13_kill_zones",
       "name": "13. Kill Zones",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "14_ai_decision_output",
+      "name": "14. AI Decision Output",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
     },
     {
       "id": "14_auction_market_theory",
       "name": "14. Auction Market Theory",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
       "id": "15_order_flow_concepts",
       "name": "15. Order Flow Concepts",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
       "id": "16_institutional_confidence_model",
       "name": "16. Institutional Confidence Model",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
       "id": "17_agent_output",
       "name": "17. Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_06.md"
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
-      "id": "agent_rule_engine_if_then",
-      "name": "Agent Rule Engine (IF → THEN)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "1_execution_pipeline",
+      "name": "1. Execution Pipeline",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "execution"
     },
     {
-      "id": "rule_evaluation_order",
-      "name": "Rule Evaluation Order",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "1_indicator_hierarchy",
+      "name": "1. Indicator Hierarchy",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
     },
     {
-      "id": "safety_rules",
-      "name": "Safety Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "1_macro_priority",
+      "name": "1. Macro Priority",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
     },
     {
-      "id": "macro_rules",
-      "name": "Macro Rules",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "1_market_structure",
+      "name": "1. Market Structure",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "trend_rules",
-      "name": "Trend Rules",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "2_break_of_structure_bos",
+      "name": "2. Break of Structure (BOS)",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "structure_rules",
-      "name": "Structure Rules",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "2_central_banks",
+      "name": "2. Central Banks",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
     },
     {
-      "id": "liquidity_rules",
-      "name": "Liquidity Rules",
-      "type": "market_structure",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "2_ema_filter",
+      "name": "2. EMA Filter",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
     },
     {
-      "id": "pattern_rules",
-      "name": "Pattern Rules",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "2_position_sizing",
+      "name": "2. Position Sizing",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
     },
     {
-      "id": "quant_filters",
-      "name": "Quant Filters",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "3_atr_filter",
+      "name": "3. ATR Filter",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
     },
     {
-      "id": "risk_rules",
-      "name": "Risk Rules",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "3_change_of_character_choch",
+      "name": "3. Change of Character (CHoCH)",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "execution_rules",
-      "name": "Execution Rules",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "3_stop_loss",
+      "name": "3. Stop Loss",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
     },
     {
-      "id": "agent_output",
-      "name": "Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "3_trading_sessions",
+      "name": "3. Trading Sessions",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
     },
     {
-      "id": "explainability",
-      "name": "Explainability",
-      "type": "general",
-      "source": "Knowledge_Base_Part_07.md"
+      "id": "4_adx_filter",
+      "name": "4. ADX Filter",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
     },
     {
-      "id": "trading_knowledge_graph_agent_edition",
-      "name": "Trading Knowledge Graph (Agent Edition)",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "4_currency_characteristics",
+      "name": "4. Currency Characteristics",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
     },
     {
-      "id": "node_types",
-      "name": "Node Types",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "4_market_structure_shift_mss",
+      "name": "4. Market Structure Shift (MSS)",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "core_graph",
-      "name": "Core Graph",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "4_take_profit",
+      "name": "4. Take Profit",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
     },
     {
-      "id": "relationship_types",
-      "name": "Relationship Types",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "5_correlations",
+      "name": "5. Correlations",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
     },
     {
-      "id": "example_edges",
-      "name": "Example Edges",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "5_liquidity",
+      "name": "5. Liquidity",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "confidence_propagation",
-      "name": "Confidence Propagation",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "5_rsi",
+      "name": "5. RSI",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
     },
     {
-      "id": "agent_traversal",
-      "name": "Agent Traversal",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "5_trade_management",
+      "name": "5. Trade Management",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "execution"
     },
     {
-      "id": "graph_json_schema",
-      "name": "Graph JSON Schema",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "6_liquidity_sweep",
+      "name": "6. Liquidity Sweep",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
     },
     {
-      "id": "explainability_graph",
-      "name": "Explainability Graph",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "6_macd",
+      "name": "6. MACD",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
     },
     {
-      "id": "future_expansion",
-      "name": "Future Expansion",
-      "type": "general",
-      "source": "Knowledge_Base_Part_08.md"
+      "id": "6_news_engine",
+      "name": "6. News Engine",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
     },
     {
-      "id": "canonical_json_yaml_objects",
-      "name": "Canonical JSON & YAML Objects",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "6_trailing_stop",
+      "name": "6. Trailing Stop",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
     },
     {
-      "id": "pattern_object",
-      "name": "Pattern Object",
-      "type": "pattern",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "7_daily_risk_limits",
+      "name": "7. Daily Risk Limits",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
     },
     {
-      "id": "indicator_object",
-      "name": "Indicator Object",
-      "type": "indicator",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "7_equal_highs_equal_lows",
+      "name": "7. Equal Highs / Equal Lows",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
     },
     {
-      "id": "macro_event_object",
-      "name": "Macro Event Object",
-      "type": "macro",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "7_volatility_regimes",
+      "name": "7. Volatility Regimes",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
     },
     {
-      "id": "trade_setup_object",
-      "name": "Trade Setup Object",
-      "type": "execution",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "7_vwap",
+      "name": "7. VWAP",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
     },
     {
-      "id": "risk_object",
-      "name": "Risk Object",
-      "type": "risk",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "8_macro_score",
+      "name": "8. Macro Score",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
     },
     {
-      "id": "knowledge_node",
-      "name": "Knowledge Node",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "8_order_blocks",
+      "name": "8. Order Blocks",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "market_structure"
+    },
+    {
+      "id": "8_trading_journal",
+      "name": "8. Trading Journal",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "general"
+    },
+    {
+      "id": "8_volume_analysis",
+      "name": "8. Volume Analysis",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
+    },
+    {
+      "id": "9_agent_rules",
+      "name": "9. Agent Rules",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
+    },
+    {
+      "id": "9_breaker_blocks",
+      "name": "9. Breaker Blocks",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "9_quality_score",
+      "name": "9. Quality Score",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "general"
+    },
+    {
+      "id": "9_volume_profile",
+      "name": "9. Volume Profile",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
     },
     {
       "id": "agent_memory_record",
       "name": "Agent Memory Record",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
     },
     {
-      "id": "rag_chunk_metadata",
-      "name": "RAG Chunk Metadata",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "id": "agent_output",
+      "name": "Agent Output",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
+    },
+    {
+      "id": "agent_rule",
+      "name": "Agent rule",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "agent_rule_engine_if_then",
+      "name": "Agent Rule Engine (IF → THEN)",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
+    },
+    {
+      "id": "agent_traversal",
+      "name": "Agent Traversal",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "bank_of_canada",
+      "name": "Bank of Canada",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "bank_of_england",
+      "name": "Bank of England",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "bank_of_japan",
+      "name": "Bank of Japan",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "bearish_engulfing",
+      "name": "Bearish Engulfing",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "bullish_engulfing",
+      "name": "Bullish Engulfing",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
+    },
+    {
+      "id": "candlestick_encyclopedia_agent_edition",
+      "name": "Candlestick Encyclopedia (Agent Edition)",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "canonical_json_yaml_objects",
+      "name": "Canonical JSON & YAML Objects",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
+    },
+    {
+      "id": "compression",
+      "name": "Compression",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "confidence_propagation",
+      "name": "Confidence Propagation",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "core_graph",
+      "name": "Core Graph",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "core_principles",
+      "name": "Core principles",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "dark_cloud_cover",
+      "name": "Dark Cloud Cover",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
+    },
+    {
+      "id": "doji",
+      "name": "Doji",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "dragonfly_doji",
+      "name": "Dragonfly Doji",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "ecb_eur",
+      "name": "ECB (EUR)",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "evening_star",
+      "name": "Evening Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "example_edges",
+      "name": "Example Edges",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "execution_rules",
+      "name": "Execution Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "execution"
+    },
+    {
+      "id": "expansion",
+      "name": "Expansion",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "explainability",
+      "name": "Explainability",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
+    },
+    {
+      "id": "explainability_graph",
+      "name": "Explainability Graph",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "federal_reserve_usd",
+      "name": "Federal Reserve (USD)",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "forex_macro_knowledge_agent_edition",
+      "name": "Forex Macro Knowledge (Agent Edition)",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "macro"
+    },
+    {
+      "id": "future_expansion",
+      "name": "Future Expansion",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "graph_json_schema",
+      "name": "Graph JSON Schema",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "indicator"
+    },
+    {
+      "id": "gravestone_doji",
+      "name": "Gravestone Doji",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "hammer",
+      "name": "Hammer",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
+    },
+    {
+      "id": "hanging_man",
+      "name": "Hanging Man",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
+    },
+    {
+      "id": "harami",
+      "name": "Harami",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
+    },
+    {
+      "id": "indicator_object",
+      "name": "Indicator Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "indicator"
+    },
+    {
+      "id": "institutional_market_concepts_agent_edition",
+      "name": "Institutional Market Concepts (Agent Edition)",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "inverted_hammer",
+      "name": "Inverted Hammer",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "knowledge_node",
+      "name": "Knowledge Node",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
+    },
+    {
+      "id": "liquidity_rules",
+      "name": "Liquidity Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "market_structure"
+    },
+    {
+      "id": "macro_event_object",
+      "name": "Macro Event Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "macro"
+    },
+    {
+      "id": "macro_rules",
+      "name": "Macro Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "macro"
+    },
+    {
+      "id": "market_regimes",
+      "name": "Market regimes",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "morning_star",
+      "name": "Morning Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "news_filter",
+      "name": "News filter",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "indicator"
+    },
+    {
+      "id": "node_types",
+      "name": "Node Types",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "objective",
+      "name": "Objective",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
+    },
+    {
+      "id": "pattern_object",
+      "name": "Pattern Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_priority",
+      "name": "Pattern Priority",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_rules",
+      "name": "Pattern Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "pattern"
+    },
+    {
+      "id": "pattern_scoring",
+      "name": "Pattern scoring",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "pattern"
+    },
+    {
+      "id": "piercing_line",
+      "name": "Piercing Line",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
     },
     {
       "id": "portfolio_state",
       "name": "Portfolio State",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
+    },
+    {
+      "id": "purpose",
+      "name": "Purpose",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "general"
+    },
+    {
+      "id": "quant_filters",
+      "name": "Quant Filters",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "indicator"
+    },
+    {
+      "id": "quantitative_filters_multi_factor_signal_model_agent_edition",
+      "name": "Quantitative Filters & Multi-Factor Signal Model (Agent Edition)",
+      "source": "Knowledge_Base_Part_05.md",
+      "type": "indicator"
+    },
+    {
+      "id": "rag_chunk_metadata",
+      "name": "RAG Chunk Metadata",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "rba",
+      "name": "RBA",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
+    },
+    {
+      "id": "rbnz",
+      "name": "RBNZ",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
+    },
+    {
+      "id": "relationship_types",
+      "name": "Relationship Types",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "risk",
+      "name": "Risk",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "risk"
+    },
+    {
+      "id": "risk_object",
+      "name": "Risk Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "risk"
+    },
+    {
+      "id": "risk_rules",
+      "name": "Risk Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "risk"
+    },
+    {
+      "id": "roadmap",
+      "name": "Roadmap",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "rule_evaluation_order",
+      "name": "Rule Evaluation Order",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
+    },
+    {
+      "id": "safety_rules",
+      "name": "Safety Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
+    },
+    {
+      "id": "scope",
+      "name": "Scope",
+      "source": "Knowledge_Base_Part_06.md",
+      "type": "general"
+    },
+    {
+      "id": "shooting_star",
+      "name": "Shooting Star",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "pattern"
+    },
+    {
+      "id": "snb",
+      "name": "SNB",
+      "source": "Knowledge_Base_Part_03.md",
+      "type": "general"
+    },
+    {
+      "id": "standard_schema",
+      "name": "Standard Schema",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "indicator"
+    },
+    {
+      "id": "structure_rules",
+      "name": "Structure Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "market_structure"
+    },
+    {
+      "id": "three_black_crows",
+      "name": "Three Black Crows",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
+    },
+    {
+      "id": "three_white_soldiers",
+      "name": "Three White Soldiers",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "general"
+    },
+    {
+      "id": "trade_execution_risk_management_agent_edition",
+      "name": "Trade Execution & Risk Management (Agent Edition)",
+      "source": "Knowledge_Base_Part_04.md",
+      "type": "risk"
+    },
+    {
+      "id": "trade_setup_object",
+      "name": "Trade Setup Object",
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "execution"
+    },
+    {
+      "id": "trading_agent_core_foundations",
+      "name": "Trading Agent Core Foundations",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "trading_knowledge_graph_agent_edition",
+      "name": "Trading Knowledge Graph (Agent Edition)",
+      "source": "Knowledge_Base_Part_08.md",
+      "type": "general"
+    },
+    {
+      "id": "trend",
+      "name": "Trend",
+      "source": "Knowledge_Base_Part_01.md",
+      "type": "general"
+    },
+    {
+      "id": "trend_rules",
+      "name": "Trend Rules",
+      "source": "Knowledge_Base_Part_07.md",
+      "type": "general"
     },
     {
       "id": "unified_agent_output",
       "name": "Unified Agent Output",
-      "type": "general",
-      "source": "Knowledge_Base_Part_09.md"
+      "source": "Knowledge_Base_Part_09.md",
+      "type": "general"
+    },
+    {
+      "id": "universal_confirmation_matrix",
+      "name": "Universal Confirmation Matrix",
+      "source": "Knowledge_Base_Part_02.md",
+      "type": "indicator"
     }
   ]
 }

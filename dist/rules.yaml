@@ -1,21 +1,336 @@
-rules:
-  - id: capital_protection_first
-    type: safety
-    if: "risk_limit_exceeded, unclear_context"
-    then: do_not_trade
-  - id: higher_timeframe_dominates
-    type: trend
-    if: lower_timeframe_signal_conflicts_with_higher_timeframe
-    then: reduce_confidence_or_skip
-  - id: confirmation_required
-    type: pattern
-    if: "pattern_detected, no_confirmation"
-    then: wait
-  - id: macro_filter
-    type: macro
-    if: macro_bias_conflicts_with_trade_direction
-    then: skip_or_reduce_size
-  - id: minimum_rr
-    type: risk
-    if: risk_reward_below_threshold
-    then: do_not_trade
+schema_version: 2.0.0
+documents:
+- source_path: rules/v2/calendar.yaml
+  sha256: 83c95c83ce3a302e16f82957aebc66a31a3804d5ea97b9ad22beb10d0c9ea7ee
+  content:
+    schema_version: 2.0.0
+    normative: true
+    timezone: UTC
+    calendar_feed:
+      mandatory: true
+      ttl_source: source.ttl_seconds
+      freshness_basis: source.observed_at
+    missing_or_stale_action: NO_TRADE
+    event_lifecycle:
+    - scheduled
+    - active
+    - released
+    - revised
+    - cancelled
+    blackout_windows_minutes:
+      tier_1:
+        pre: 30
+        post: 30
+      tier_2:
+        pre: 15
+        post: 15
+      tier_3:
+        pre: 5
+        post: 5
+    window_semantics:
+      interval: closed
+      anchor:
+        scheduled: scheduled_at
+        active: scheduled_at
+        released: released_at
+        revised: revised_at
+      affected_only: true
+    lifecycle_actions:
+      scheduled: apply_tier_window
+      active: NO_TRADE
+      released: apply_post_window
+      revised: restart_post_window
+      cancelled: ignore
+    unknown_tier_or_lifecycle_action: NO_TRADE
+- source_path: rules/v2/causality.yaml
+  sha256: cbb2108aed6b88ce56fef6ad782c988d1cae6409085e5d53056799a8b2e661a5
+  content:
+    schema_version: 2.0.0
+    normative: true
+    time_basis: UTC
+    as_of_contract:
+      condition: as_of <= decision_time
+      violation_action: NO_TRADE
+    closed_bar_contract:
+      consumed_bar_condition: is_closed == true and close_time <= as_of
+      unclosed_bar_action: NO_TRADE
+    observation_contract:
+      condition: every consumed observed_at, released_at, revised_at, and received_at <= as_of
+      future_dated_action: NO_TRADE
+    feature_contract:
+      condition: each signal declares observed_at, source_feed, provenance, and one or more bar_dependencies; each dependency resolves to a canonical bar whose window ends at or before as_of
+      unknown_dependency_action: NO_TRADE
+      incomplete_warmup_action: NO_TRADE
+    calendar_contract:
+      scheduled_information: name, tier, scheduled_at, affected_assets may be used once received_at <= as_of
+      release_information: actual/released/revised values may be used only when their corresponding timestamp <= as_of
+      violation_action: NO_TRADE
+    unknown_timestamp_action: NO_TRADE
+- source_path: rules/v2/data_quality.yaml
+  sha256: e227c7105f0b8d79c37c722005422215765ec12dd07d860089a5d2f407a10baa
+  content:
+    schema_version: 2.0.0
+    normative: true
+    required_feeds:
+    - prices
+    - calendar
+    freshness:
+      formula: age_seconds = decision_time - observed_at
+      valid_when: 0 <= age_seconds <= ttl_seconds
+      boundary: inclusive
+      future_observation_action: NO_TRADE
+    source_status:
+      accepted:
+      - ok
+      vetoed:
+      - missing
+      - stale
+      - partial
+      - error
+    completeness:
+      valid_when: data_quality.complete == true and data_quality.partial == false
+      contradiction_action: NO_TRADE
+    clock_skew:
+      formula: absolute(provider_clock - engine_clock)
+      valid_when: clock_skew_seconds <= max_clock_skew_seconds
+    fail_closed:
+      missing_required_field: NO_TRADE
+      missing_mandatory_feed: NO_TRADE
+      stale_mandatory_feed: NO_TRADE
+      partial_snapshot: NO_TRADE
+      exceeded_clock_skew: NO_TRADE
+      unknown_status: NO_TRADE
+- source_path: rules/v2/decision_policy.yaml
+  sha256: 6c1608f06caed30331e7e7aecfac8ec50085d0bf6e5d271168cf25a71da1f06b
+  content:
+    schema_version: 2.0.0
+    normative: true
+    policy_id: deterministic_fail_closed_v2
+    stop_after_veto: true
+    default_on_error: NO_TRADE
+    evaluation_order:
+    - input_schema
+    - data_quality
+    - calendar
+    - causality
+    - safety
+    - portfolio
+    - net_rr
+    - scoring
+    - decision
+    tie_breaking: 'not applicable: veto priority is unique and scoring signals are boolean IDs evaluated once'
+    veto_rules:
+    - priority: 10
+      id: INPUT_SCHEMA_INVALID
+      when: snapshot fails canonical JSON Schema
+      action: NO_TRADE
+    - priority: 20
+      id: MANDATORY_FEED_MISSING
+      when: required feed absent or mandatory feed status is missing/error
+      action: NO_TRADE
+    - priority: 30
+      id: MANDATORY_FEED_STALE
+      when: decision_time - source.observed_at > source.ttl_seconds or source status is stale
+      action: NO_TRADE
+    - priority: 40
+      id: CLOCK_SKEW_EXCEEDED
+      when: data_quality.clock_skew_seconds > data_quality.max_clock_skew_seconds
+      action: NO_TRADE
+    - priority: 50
+      id: PARTIAL_SNAPSHOT
+      when: data_quality.complete is false, data_quality.partial is true, or mandatory source status is partial
+      action: NO_TRADE
+    - priority: 60
+      id: CALENDAR_MISSING_OR_STALE
+      when: calendar status is not current or its mandatory source is unavailable/stale
+      action: NO_TRADE
+    - priority: 70
+      id: EVENT_BLACKOUT_ACTIVE
+      when: affected instrument is inside inclusive tier pre/post window or lifecycle is active
+      action: NO_TRADE
+    - priority: 80
+      id: UNCLOSED_BAR
+      when: any bar consumed by a signal has is_closed != true or close_time > as_of
+      action: NO_TRADE
+    - priority: 85
+      id: UNKNOWN_SIGNAL_DEPENDENCY
+      when: a signal references a bar_id absent from the canonical snapshot
+      action: NO_TRADE
+    - priority: 90
+      id: LOOKAHEAD_DATA
+      when: as_of > decision_time or any consumed observation/event release timestamp > as_of
+      action: NO_TRADE
+    - priority: 100
+      id: MARKET_CLOSED
+      when: market is not executable
+      action: NO_TRADE
+    - priority: 110
+      id: LOSS_LIMIT_REACHED
+      when: daily or weekly loss limit has been reached
+      action: NO_TRADE
+    - priority: 115
+      id: CONSECUTIVE_LOSS_LIMIT_REACHED
+      when: configured consecutive loss limit has been reached
+      action: NO_TRADE
+    - priority: 118
+      id: INVALID_ORDER_FIELDS
+      when: candidate direction, entry, stop, and target geometry is not executable
+      action: NO_TRADE
+    - priority: 119
+      id: STOP_INSIDE_NOISE
+      when: an executable candidate lacks an affirmative stop_outside_noise gate
+      action: NO_TRADE
+    - priority: 120
+      id: PORTFOLIO_LIMIT_EXCEEDED
+      when: candidate projected per-trade/open risk or position count exceeds limit
+      action: NO_TRADE
+    - priority: 130
+      id: CORRELATED_LIMIT_EXCEEDED
+      when: candidate projected correlated cluster risk exceeds limit
+      action: NO_TRADE
+    - priority: 140
+      id: NET_RR_BELOW_MINIMUM
+      when: cost inputs missing or computed net_rr < configured minimum
+      action: NO_TRADE
+    post_veto_rules:
+    - If a veto fires, emit NO_TRADE with that veto ID and do not evaluate any lower-priority gate, score, size, or order field.
+    - If no veto fires, compute setup_quality_score exactly once, map it to exactly one band, then apply the band's action.
+    - BUY/SELL direction comes from the validated setup; absent or ambiguous direction produces WAIT, never an inferred trade.
+- source_path: rules/v2/migration_v1.yaml
+  sha256: 66bdd66cae9a0c87e999765b3996b9f6ba40d86db3ff9c7fb904ddb1edcad082
+  content:
+    schema_version: 2.0.0
+    normative: true
+    migration_from: v1
+    notes:
+    - rules/*.yaml outside v2 and source_parts are preserved as historical guidance, not executable authority.
+    - v1 score/total_score/buy_setup_score/sell_setup_score fields map to the sole v2 setup_quality_score after group caps; they must not be summed together.
+    - v1 overlapping >= thresholds are replaced by half-open, non-overlapping bands in scoring.yaml.
+    - v1 gross RR < 2 check is replaced by net RR after spread, commission, and slippage.
+    - v1 Tier-1 15-minute rule is replaced by tier-specific inclusive pre/post lifecycle windows.
+    - v1 skip/reduce-confidence ambiguity is replaced by deterministic WAIT or NO_TRADE.
+    - v1 output objects must be transformed to schemas/agent_output.schema.json; no silent defaults are permitted.
+    precedence: rules/v2 YAML and v2 JSON Schemas override conflicting v1 prose or YAML
+- source_path: rules/v2/risk.yaml
+  sha256: f2779a60059b2e41b0ef80a6d3819db60ac6cdf783eb70134cde34fac2988132
+  content:
+    schema_version: 2.0.0
+    normative: true
+    units: percent_of_current_equity
+    limits_percent:
+      per_trade: 1.0
+      portfolio_open_risk: 3.0
+      correlated_cluster_risk: 1.5
+      daily_loss: 2.0
+      weekly_loss: 5.0
+    max_open_positions: 5
+    max_consecutive_losses: 3
+    limit_semantics:
+      prospective: true
+      comparison: reject when projected value > limit; loss limits reject when current value >= limit
+      correlated_exposure: sum absolute stop risk for positions and candidate sharing a configured correlation cluster
+      unknown_cluster_action: NO_TRADE
+    net_rr:
+      minimum: 2.0
+      formula: (gross_reward - total_costs) / (gross_risk + total_costs)
+      total_costs:
+      - spread
+      - commission
+      - slippage
+      - swap_roll
+      cost_unit: price_per_unit_round_trip
+      swap_roll_applicability: required field; zero only when audited holding horizon has no swap/roll charge
+      price_basis: one_unit_round_trip
+      missing_cost_action: NO_TRADE
+      nonpositive_denominator_action: NO_TRADE
+- source_path: rules/v2/scoring.yaml
+  sha256: 4ef12ff76763263c49e4cd9964cf37c2f77b40b276b519a27818718c0bb2727a
+  content:
+    schema_version: 2.0.0
+    normative: true
+    score_name: setup_quality_score
+    minimum_score: 0
+    maximum_score: 100
+    aggregation: sum(min(group unique-evidence sum, group cap))
+    unknown_signal_action: NO_TRADE
+    duplicate_signal_action: NO_TRADE
+    evidence_policy: A signal_id, evidence_id, or non-null exclusivity_group may contribute at most once.
+    non_scoring_gates:
+      closed_bar_confirmation: Causality prerequisite only; never awards points.
+      stop_outside_noise: 'Mandatory veto: false or absent for an executable setup is NO_TRADE.'
+    groups:
+    - id: context
+      cap: 25
+      signals:
+      - id: higher_timeframe_alignment
+        points: 15
+        semantics: Candidate direction equals the closed higher-timeframe trend algorithm output.
+      - id: regime_supports_setup
+        points: 10
+        semantics: Declared regime classifier permits this setup family and direction.
+      - id: macro_alignment
+        points: 10
+        semantics: Point-in-time macro model supports direction; all declared macro feeds are mandatory.
+    - id: structure
+      cap: 25
+      signals:
+      - id: confirmed_bos_or_choch
+        points: 15
+        semantics: Closed-bar BOS confirms direction; CHoCH alone is reversal context and requires displacement confirmation.
+      - id: displacement
+        points: 10
+        semantics: Closed range/body exceeds the declared displacement threshold in candidate direction.
+      - id: valid_structure_location
+        points: 10
+        semantics: Entry is inside the algorithm-declared structural location bounds.
+    - id: liquidity
+      cap: 20
+      signals:
+      - id: directional_liquidity_sweep
+        points: 12
+        semantics: A closed bar swept and rejected the declared opposing liquidity level.
+      - id: liquidity_target_identified
+        points: 8
+        semantics: Target references a known, unconsumed liquidity level in candidate direction.
+      - id: session_liquidity_support
+        points: 5
+        semantics: Canonical open session has sufficient declared liquidity ratio.
+    - id: confirmation
+      cap: 20
+      signals:
+      - id: momentum_confirmation
+        points: 10
+        semantics: Versioned momentum calculation crossed its declared directional threshold on closed data.
+      - id: volume_confirmation
+        points: 10
+        semantics: Versioned volume calculation exceeds its declared baseline on closed data.
+    - id: execution_quality
+      cap: 10
+      signals:
+      - id: spread_normal
+        points: 10
+        semantics: Canonical quote spread ratio is at or below the declared normal threshold.
+      - id: favorable_session
+        points: 3
+        semantics: Canonical open session is in the instrument's declared preferred window.
+    bands:
+    - id: reject
+      min_inclusive: 0
+      max_exclusive: 60
+      action: NO_TRADE
+    - id: watch
+      min_inclusive: 60
+      max_exclusive: 70
+      action: WAIT
+    - id: medium
+      min_inclusive: 70
+      max_exclusive: 80
+      action: TRADE_IF_ALL_GATES_PASS
+    - id: high
+      min_inclusive: 80
+      max_exclusive: 90
+      action: TRADE_IF_ALL_GATES_PASS
+    - id: elite
+      min_inclusive: 90
+      max_inclusive: 100
+      action: TRADE_IF_ALL_GATES_PASS

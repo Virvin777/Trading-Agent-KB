@@ -1,0 +1,12 @@
+schema_version: 2.0.0
+normative: true
+migration_from: v1
+notes:
+  - "rules/*.yaml outside v2 and source_parts are preserved as historical guidance, not executable authority."
+  - "v1 score/total_score/buy_setup_score/sell_setup_score fields map to the sole v2 setup_quality_score after group caps; they must not be summed together."
+  - "v1 overlapping >= thresholds are replaced by half-open, non-overlapping bands in scoring.yaml."
+  - "v1 gross RR < 2 check is replaced by net RR after spread, commission, and slippage."
+  - "v1 Tier-1 15-minute rule is replaced by tier-specific inclusive pre/post lifecycle windows."
+  - "v1 skip/reduce-confidence ambiguity is replaced by deterministic WAIT or NO_TRADE."
+  - "v1 output objects must be transformed to schemas/agent_output.schema.json; no silent defaults are permitted."
+precedence: "rules/v2 YAML and v2 JSON Schemas override conflicting v1 prose or YAML"

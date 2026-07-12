@@ -1,27 +1,544 @@
-[
-  {
-    "source": "pattern",
-    "target": "confirmation",
-    "relation": "requires_confirmation"
-  },
-  {
-    "source": "setup",
-    "target": "invalidation_condition",
-    "relation": "invalidated_by"
-  },
-  {
-    "source": "trade_setup",
-    "target": "macro_context",
-    "relation": "filtered_by_macro"
-  },
-  {
-    "source": "trade",
-    "target": "risk_rule",
-    "relation": "managed_by_risk"
-  },
-  {
-    "source": "signal",
-    "target": "multi_factor_score",
-    "relation": "scored_by"
-  }
-]
+{
+  "edges": [
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l17--f37701f0764c",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l17--f37701f0764c",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l23--35aa7ed6a28f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l35--ff8ce4105682",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l45--30ca68b61d61",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l49--210267bf9d64",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l49--210267bf9d64",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-data_contract_and_causality--l1--729ef679a35f:section:knowledge-core-data_contract_and_causality--l5--44794cee3e79",
+      "source": "section:knowledge-core-data_contract_and_causality--l1--729ef679a35f",
+      "target": "section:knowledge-core-data_contract_and_causality--l5--44794cee3e79",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l103--0dae7ce80e5c",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l36--4541879ad56f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l51--e00dbfc8e1a1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l72--b6c787441de8",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l78--9c1d566a057f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l86--816ce41647fd",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4:section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l1--4c0c208e62b4",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l92--246fcdfb4cc5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l17--dd9e9a34983e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l22--08407eaf0020",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l27--22dc099afec4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00:section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l15--436ce976dd00",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l32--c64404058dae",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a:section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4",
+      "source": "section:knowledge-core-trading_agent_core_foundations--l3--a154f2c2c52a",
+      "target": "section:knowledge-core-trading_agent_core_foundations--l7--efcfbaf602b4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20:section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63",
+      "source": "section:knowledge-execution-trade_execution_and_risk_management--l2--f427c5e91e20",
+      "target": "section:knowledge-execution-trade_execution_and_risk_management--l4--03cdd7e98b63",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l13--47a678fd67bf",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l13--47a678fd67bf",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l27--da4e78dfa403",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l27--da4e78dfa403",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l33--add9383cbcb9",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l33--add9383cbcb9",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l41--25da194e7fe0",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l41--25da194e7fe0",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc:section:knowledge-indicators-indicator_specification--l5--80786dfe26a5",
+      "source": "section:knowledge-indicators-indicator_specification--l1--c92cc22fdbfc",
+      "target": "section:knowledge-indicators-indicator_specification--l5--80786dfe26a5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784:section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df",
+      "source": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l2--9fc93c9c5784",
+      "target": "section:knowledge-indicators-quantitative_filters_multi_factor_model--l6--9afc405ef0df",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l11--479e0fce7a7e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l17--afb678693dd5",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l17--afb678693dd5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l23--f0b5d549af37",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l23--f0b5d549af37",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l27--211a4828c307",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l27--211a4828c307",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-brent_playbook--l1--1523ad418e04:section:knowledge-instruments-brent_playbook--l5--facaabd69c71",
+      "source": "section:knowledge-instruments-brent_playbook--l1--1523ad418e04",
+      "target": "section:knowledge-instruments-brent_playbook--l5--facaabd69c71",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l11--72f51fc5411c",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l19--8a1ae660ecc6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l25--4011693550d0",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l29--12117aebbffe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da:section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4",
+      "source": "section:knowledge-instruments-forex_pair_playbook--l1--78e27f1399da",
+      "target": "section:knowledge-instruments-forex_pair_playbook--l5--36ee86739be4",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l15--3ea50a88fe86",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l21--742a050e64c7",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l25--25f9394db03e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l5--1b524914ffe3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683:section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1",
+      "source": "section:knowledge-instruments-xagusd_playbook--l1--1b60169c2683",
+      "target": "section:knowledge-instruments-xagusd_playbook--l9--67c0c8a9e1a1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l17--5ff66f5dbc07",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l23--8b36a4321e2f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l27--8a7e139530a9",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l5--4b4a6b5f88c6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a:section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d",
+      "source": "section:knowledge-instruments-xauusd_playbook--l1--c1fa21c8594a",
+      "target": "section:knowledge-instruments-xauusd_playbook--l9--8ff3262a1e8d",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d:section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l2--024aa8cdb29d",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l6--d4bd070cf7c3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l104--edb01672ec94",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l113--f61e24f91bfe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l37--0daa385cb9c1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l55--3b2a96a0f43e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l65--da9faf23d6e2",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l77--d20c1acfe8f8",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l88--64cd169ee973",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456:section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077",
+      "source": "section:knowledge-macro-forex_macro_knowledge--l35--caaf27820456",
+      "target": "section:knowledge-macro-forex_macro_knowledge--l94--7a9730753077",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l11--0111641f2bd1",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l11--0111641f2bd1",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l19--3ee57eff9e67",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l19--3ee57eff9e67",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l30--64485936324e",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l30--64485936324e",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l42--1df1ae77169f",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l42--1df1ae77169f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l48--5c7279a965c5",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l48--5c7279a965c5",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l5--06a44d6abcdc",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l5--06a44d6abcdc",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l54--b9d4c660e5fe",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-macro-live_macro_model--l1--dcc03d4eae75:section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6",
+      "source": "section:knowledge-macro-live_macro_model--l1--dcc03d4eae75",
+      "target": "section:knowledge-macro-live_macro_model--l58--0cb8a1d0fee6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69:section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66",
+      "source": "section:knowledge-market_structure-institutional_market_concepts--l2--78636c2c9d69",
+      "target": "section:knowledge-market_structure-institutional_market_concepts--l6--23fd4e876c66",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l18--ab8f1ea866dd",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l24--901762633ba2",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l24--901762633ba2",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l34--e2affa8d80c3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l40--9efaf04cdd53",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l46--83b6a4083bc3",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l5--98e99e2c0f9f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l52--4eec893d0d82",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84:section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857",
+      "source": "section:knowledge-market_structure-operational_definitions--l1--2c13fb267c84",
+      "target": "section:knowledge-market_structure-operational_definitions--l58--b7f569c4e857",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l103--dfd415598c0f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l108--b8f277e6553d",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l122--a313af58a33f",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l128--9be230a2f460",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l134--c55d5ddfa104",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l140--d4f7d09d1087",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l19--5703040bd2a7",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l4--0e656aff4c48",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l40--34b9cea30000",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l47--aa9b3f3427d6",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l53--9b271081af6b",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l64--0293378b5a98",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l75--e04814242eac",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l80--cd621c74b345",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l86--d912a7969834",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l92--737b90e61483",
+      "type": "contains"
+    },
+    {
+      "id": "contains:section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46:section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414",
+      "source": "section:knowledge-patterns-candlestick_encyclopedia--l2--6e81f2246a46",
+      "target": "section:knowledge-patterns-candlestick_encyclopedia--l97--875372ad0414",
+      "type": "contains"
+    }
+  ]
+}
